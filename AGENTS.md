@@ -17,6 +17,7 @@
 | 2026-11-28 | 프롬프트 확인 단계 신설 및 비율·6대 이미지 스타일 유형 선택 게이트 도입 | `AGENTS.md`, `pokemon-album-orchestrator`, `style-presets.md` | 프롬프트 확인 시 비율과 스타일 유형(애니메이션, 아트워크, 흑백레트로 등)을 입력받도록 워크플로우 개선 |
 | 2026-11-28 | 한 이미지 내 동일 포켓몬 중복 금지 규칙 및 자동 점검 스크립트 추가 | `album-concept-designer`(SKILL·사전·`check_duplicates.py`), `qa-checklist.md`, `art-director`, `visual-qa` | 한 장에 같은 포켓몬이 여러 마리 나오지 않도록 해달라는 사용자 요청 |
 | 2026-11-28 | 인화 재단 안전 영역(가장자리 4%) 내 포켓몬 배치 구도 규칙 추가 (배경은 100% 정상 풀블리드 유지, 후처리 블러 패딩 금지) | `album-concept-designer`, `image-render-pipeline`, `visual-qa-inspector`, `art-director`, `visual-qa` | 배경은 화면 끝까지 정상적으로 그리고 포켓몬들만 인화 재단선(4%) 안으로 배치되도록 스킬 수정 요청 |
+| 2026-11-29 | 세로형 포켓몬 홀로카드(TCG) 6대 홀로 종류 프리셋 및 11종 실제 그래픽 속성 에너지 아이콘 렌더러·스킬 추가 | `render_tcg_card.py`, `tcg-card-guide.md`, `album-concept-designer`, `image-render-pipeline`, `visual-qa-inspector`, 에이전트 3종 | 세로형 포켓몬 카드 제작 시 속성 표시를 실제 그래픽 아이콘으로 하고 홀로카드 종류를 다양화해 달라는 사용자 요청 |
 | 2026-11-28 | 업스케일·실효 DPI 경고, `contain` 블러 배경(흰 테두리 제거), 외부 API 비율 크롭 구도 지시 추가 | `process_image.py`, `gemini_api.py`, `image-render-pipeline`(SKILL·`provider-guide.md`), `visual-qa-inspector` | 하네스 검수: "300 DPI 무손실" 표기와 실제 해상도 차이, 크롭 잘림 위험 |
 | 2026-11-28 | 갤러리 빌드를 임시 폴더 후 교체 방식으로 변경(잔여 파일 제거), 슬러그 충돌 시 자동 백업·`--replace` 도입, 로컬 절대경로·`caption`/`director_note`/`page_type` 필드 및 스토리북 문구 제거 | `build_album.py`, `christmas-album-builder`, `album-publisher`, `qa-checklist.md`, `visual-qa-inspector` | 하네스 검수: 이전 버전 잔재와 재빌드 동작 문제 |
 | 2026-11-28 | 오케스트레이터에 실행 모드, 데이터 흐름, 실행 유형 판별, 에러 핸들링, 테스트 시나리오 추가 | `pokemon-album-orchestrator` | 하네스 검수: 오케스트레이터 구성 누락 |

@@ -1,111 +1,81 @@
 {
-  "album_title": "포켓몬 레전드 & 에이스 대결 화보 컬렉션",
+  "album_title": "포켓몬 홀로그램 카드 인화 컬렉션 (4×6 세로형 300 DPI)",
   "album_subtitle": "",
-  "album_slug": "pokemon-epic-battle-showdown",
-  "style_name": "공식 3D/2.5D 고선명 CG 화보",
-  "style_anchor": "Vibrant official Pokemon promotional 3D/2.5D CG battle illustration, smooth tactile 3D character shading with dramatic rim lighting, crisp high-definition details, luminous elemental energy effects (blue dragon flames, hydro vortex, psychic aura, lightning bolts), lively wide-angle full-bleed panorama, sharp focus across all characters.",
-  "negative_constraints": "no white borders, no frame margins, no text, no watermarks, no corner icons, no duplicated Pokemon species, keep all non-giant Pokemon strictly inside the central 85% print-safe zone with normal sharp background extending to all canvas edges.",
+  "album_slug": "pokemon-tcg-vertical-cards",
+  "style_name": "공식 3D/2.5D 홀로그램 CG 풀아트 카드",
   "print_spec": {
-    "target_width": 1800,
-    "target_height": 1200,
-    "aspect_ratio": "3:2",
-    "print_size_inch": "6x4 in",
+    "target_width": 1200,
+    "target_height": 1800,
+    "aspect_ratio": "2:3",
+    "print_size_inch": "4x6 in",
     "dpi": 300
   },
   "pages": [
     {
       "page_id": 1,
-      "slug": "mega-charizard-x-vs-gyarados",
-      "title": "수직 급강하 vs 대해일 로우앵글 — 메가리자몽X vs 갸라도스",
+      "slug": "zamazenta-ex-royal-gold-sar",
+      "title": "자마젠타 ex — 로열 골드 SAR 홀로",
       "pokemons": [
-        "메가리자몽X",
-        "갸라도스",
-        "거북왕",
-        "루카리오",
-        "개굴닌자",
-        "핫삼",
-        "전룡",
-        "윈디"
+        "자마젠타"
       ],
-      "target_width": 1800,
-      "target_height": 1200,
-      "aspect_ratio": "3:2",
-      "generation_prompt": "Vibrant official Pokemon promotional 3D/2.5D CG battle illustration, smooth tactile 3D character shading with dramatic rim lighting, crisp high-definition details, luminous elemental energy effects (blue dragon flames, hydro vortex, psychic aura, lightning bolts), lively wide-angle full-bleed panorama, sharp focus across all characters. DRAMATIC LOW-ANGLE VERTICAL CLASH PERSPECTIVE (NOT a flat side-by-side profile view): camera positioned low near the churning ocean surface tilting upward toward the stormy twilight sky. Full-bleed crisp background extending normally to all canvas edges while keeping all Pokemon comfortably inward inside the central 85% print-safe zone. In a volcanic coastal canyon, colossal blue serpentine Gyarados erupts vertically upward out of a swirling sea vortex in the lower-center foreground, twisting its massive body in a spiral and roaring toward the sky; directly above in the upper-center sky, jet-black Mega Charizard X (with sky-blue belly and glowing blue mouth flames) folds its wings and dives steeply downward at a sharp diagonal angle with a blazing blue Dragon Claw aimed straight down at Gyarados; inward on the left cliff terrace, Blastoise braces its cannons beside Lucario and glowing Ampharos; inward on the right rocky spire, Greninja leaps in mid-air above Scizor and fiery Arcanine. Each Pokemon species appears exactly once, no duplicates, no clipped Pokemon at the outer 4% photo print trim line, no text, no watermarks."
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3"
     },
     {
       "page_id": 2,
-      "slug": "mewtwo-vs-rayquaza-and-lugia",
-      "title": "오버더숄더 천공 정면 돌진 — 뮤츠 vs 레쿠쟈 & 루기아",
+      "slug": "zamazenta-ex-rainbow-hyper",
+      "title": "자마젠타 ex — 레인보우 하이퍼 HR 홀로",
       "pokemons": [
-        "뮤츠",
-        "레쿠쟈",
-        "루기아",
-        "칠색조",
-        "디아루가",
-        "펄기아",
-        "기라티나"
+        "자마젠타"
       ],
-      "target_width": 1800,
-      "target_height": 1200,
-      "aspect_ratio": "3:2",
-      "generation_prompt": "Vibrant official Pokemon promotional 3D/2.5D CG battle illustration, smooth tactile 3D character shading with dramatic rim lighting, crisp high-definition details, luminous elemental energy effects (blue dragon flames, hydro vortex, psychic aura, lightning bolts), lively wide-angle full-bleed panorama, sharp focus across all characters. CINEMATIC OVER-THE-SHOULDER 3D DEPTH PERSPECTIVE (NOT a flat left-vs-right profile): camera placed behind and slightly below Mewtwo in the lower-left foreground looking outward into the vast sky temple abyss. Full-bleed crisp background extending normally to all canvas edges while keeping all Pokemon comfortably inward inside the central 85% print-safe zone. In the lower-left foreground seen from a three-quarter rear-side angle, Mewtwo hovers with one arm thrust forward projecting a dome-like violet Psychic shield and orb; charging directly toward the camera from the upper-right depth with dramatic foreshortening, colossal emerald-green Rayquaza coils out of golden thunderclouds with jaws wide open in a Dragon Ascent strike while silver-winged Lugia banks sharply in a steep aerial turn on the upper-left sky; inward on the mid-distance floating temple pillars below, rainbow Ho-Oh flares sacred wings opposite Dialga, Palkia, Giratina, and Garchomp. Each Pokemon species appears exactly once, no duplicates, no clipped characters at the outer 4% trim line, no text, no watermarks."
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3"
     },
     {
       "page_id": 3,
-      "slug": "tyranitar-garchomp-vs-dragonite-salamence",
-      "title": "괴수와 드래곤의 대격돌 — 마기라스·한카리아스 vs 망나뇽·보만다",
+      "slug": "zamazenta-ex-cyber-silver",
+      "title": "자마젠타 ex — 플래티넘 실버 테라 ex 홀로",
       "pokemons": [
-        "마기라스",
-        "한카리아스",
-        "망나뇽",
-        "보만다",
-        "메타그로스",
-        "팬텀",
-        "삼삼드래",
-        "초염몽"
+        "자마젠타"
       ],
-      "target_width": 1800,
-      "target_height": 1200,
-      "aspect_ratio": "3:2",
-      "generation_prompt": "Vibrant official Pokemon promotional 3D/2.5D CG battle illustration, smooth tactile 3D character shading with dramatic rim lighting, crisp high-definition details, luminous elemental energy effects (blue dragon flames, hydro vortex, psychic aura, lightning bolts), lively wide-angle full-bleed panorama, sharp focus across all characters. Full-bleed crisp background extending normally to all canvas edges while keeping all Pokemon comfortably inward inside the central 85% print-safe zone. Inside a lightning-lit rocky mountain crater arena at night, powerhouse pseudo-legendary Pokemon collide: in the foreground left-center, armored green Tyranitar summons jagged rock pillars beside dark-blue Mach dragon Garchomp slashing with glowing Dragon Claws; charging from the foreground right-center, orange Dragonite with a thunder-charged fist and crimson-winged blue dragon Salamence breathing fire meet them head-on; inward in the midground left, silver-blue steel spider-tank Metagross levitates with psychic glow beside purple Gengar casting ghostly dark energy; inward in the midground right, tri-headed dark dragon Hydreigon hovers above fiery martial-arts monkey Infernape wreathed in crown flames. Each Pokemon species appears exactly once, no duplicates, no clipped Pokemon at the 4% photo print trim line."
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3"
     },
     {
       "page_id": 4,
-      "slug": "groudon-vs-kyogre-cataclysm",
-      "title": "상공 조감도 나선 해일·용암 격돌 — 그란돈 vs 가이오가",
+      "slug": "zamazenta-ex-obsidian-gold-ur",
+      "title": "자마젠타 ex — 옵시디언 블랙 & 골드 UR 홀로",
       "pokemons": [
-        "그란돈",
-        "가이오가",
-        "나무킹",
-        "번치코",
-        "대짱이",
-        "밀로틱",
-        "보스로라",
-        "앱솔"
+        "자마젠타"
       ],
-      "target_width": 1800,
-      "target_height": 1200,
-      "aspect_ratio": "3:2",
-      "generation_prompt": "Vibrant official Pokemon promotional 3D/2.5D CG battle illustration, smooth tactile 3D character shading with dramatic rim lighting, crisp high-definition details, luminous elemental energy effects (blue dragon flames, hydro vortex, psychic aura, lightning bolts), lively wide-angle full-bleed panorama, sharp focus across all characters. HIGH-ANGLE BIRD'S-EYE AERIAL OVERHEAD PERSPECTIVE looking down at a swirling yin-yang vortex where blazing magma cliffs collide with a deep-blue ocean maelstrom. Full-bleed crisp background extending normally to all canvas edges while keeping all Pokemon comfortably inward inside the central 85% print-safe zone. Seen from high above at a dramatic 45-degree downward angle: on the curved crimson lava peninsula on the lower-left, massive armored Groudon crouches low and slams both claws into the crust, sending a semicircular fan of glowing Precipice Blades erupting upward; on the upper-right crest of a giant curling tsunami wave, colossal deep-blue Kyogre breaches high out of the water in a dynamic curved mid-air arc with glowing red fin circuit lines shining brightly; inward along the inner rocky curve below, Sceptile, Blaziken, and Aggron leap across basalt stones while Swampert, coiling Milotic, and Absol ride the inner surf. Each Pokemon species appears exactly once, no duplicates, no clipped Pokemon at the outer 4% photo print trim line, no text, no watermarks."
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3"
     },
     {
       "page_id": 5,
-      "slug": "zacian-mega-lucario-vs-zekrom-reshiram",
-      "title": "초근접 성검 vs 뇌격 크로스 타격 — 자시안·메가루카리오 vs 제크로무·레시라무",
+      "slug": "zamazenta-ex-crimson-vmax",
+      "title": "자마젠타 ex — 크림슨 플레어 VMAX 홀로",
       "pokemons": [
-        "자시안",
-        "메가루카리오",
-        "제크로무",
-        "레시라무",
-        "파라블레이즈",
-        "제라오라",
-        "카디나르마",
-        "드래펄트"
+        "자마젠타"
       ],
-      "target_width": 1800,
-      "target_height": 1200,
-      "aspect_ratio": "3:2",
-      "generation_prompt": "Vibrant official Pokemon promotional 3D/2.5D CG battle illustration, smooth tactile 3D character shading with dramatic rim lighting, crisp high-definition details, luminous elemental energy effects (blue dragon flames, hydro vortex, psychic aura, lightning bolts), lively wide-angle full-bleed panorama, sharp focus across all characters. DYNAMIC CLOSE-QUARTERS MID-IMPACT COLLISION WITH DIAGONAL ACTION CHOREOGRAPHY (direct physical weapon-to-claw clash in the very center, NOT standing apart shooting beams). Full-bleed crisp background extending normally to all canvas edges while keeping all Pokemon comfortably inward inside the central 85% print-safe zone. At the center of a grand aurora-lit stone colosseum, Crowned Sword Zacian leaps high in a spinning mid-air slash, driving its gleaming golden broadsword directly against the massive blue-lightning-wrapped claw of towering black dragon Zekrom in a blinding burst of golden-and-cyan impact sparks and circular shockwave rings; simultaneously in the lower-center foreground beneath their clash, Mega Lucario lunges in a low dynamic sweeping kick with a glowing Aura Sphere while pure-white dragon Reshiram ascends steeply into the upper-center sky behind Zekrom with wings spread wide showering crimson embers; inward on the left arena floor, Ceruledge and Zeraora dash in dynamic combat poses while Armarouge and Dragapult maneuver inward on the right. Each Pokemon species appears exactly once, no duplicates, no clipped Pokemon at the outer 4% photo print trim line, no text, no watermarks."
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3"
+    },
+    {
+      "page_id": 6,
+      "slug": "zamazenta-ex-vintage-cosmos",
+      "title": "자마젠타 ex — 빈티지 코스모스 홀로",
+      "pokemons": [
+        "자마젠타"
+      ],
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3"
     }
   ]
 }

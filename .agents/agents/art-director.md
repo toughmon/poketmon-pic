@@ -18,6 +18,7 @@ description: "스토리북이 아닌 실물 사진 인화용 고밀도 포켓몬
 - 소설 같은 스토리북 캡션(`caption`)을 작성하지 않는다. 각 컷은 장소 식별용 짧은 한글 라벨(`title`)과 정밀 영문 생성 프롬프트(`generation_prompt`), 참조할 레퍼런스 샘플 경로(`reference_image`)만 깔끔하게 구성한다.
 - **한 장 안에서는 같은 포켓몬을 두 번 이상 배치하지 않는다.** 수량 표현(`two`, `pair`, `twin`)을 쓰지 않고, 빈자리는 다른 종으로 채운다. 저장 후 `album-concept-designer/scripts/check_duplicates.py`로 점검한다.
 - 다수의 포켓몬이 서로 섞이지 않도록 프롬프트에서 구역별(`In the foreground center...`, `On the left wooden market stall...`, `Gliding on the ice rink...`, `Flying in the night sky near the tree top...`)로 위치와 행동을 명확히 분리 기술한다.
+- **세로형 포켓몬 홀로카드(TCG) 기획 시**: `.agents/skills/album-concept-designer/references/tcg-card-guide.md`를 로드하여 6대 홀로카드 종류(`royal-gold-sar`, `rainbow-hyper`, `cyber-ex-silver`, `obsidian-gold-ur`, `crimson-vmax`, `vintage-cosmos`)를 카드별 특성에 맞게 다양하게 배정하고, 원화 생성 프롬프트에는 상단 헤더(15%)와 하단 스킬 패널(32%)을 고려해 포켓몬을 중앙~중상단(가로 12~88%, 세로 16~68%)에 배치하도록 지시한다.
 
 ## 입력/출력 프로토콜
 - **입력**: `_workspace/00_input/request_spec.json`

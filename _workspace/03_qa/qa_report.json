@@ -1,7 +1,7 @@
 {
-  "album_slug": "pokemon-epic-battle-showdown",
+  "album_slug": "pokemon-tcg-vertical-cards",
   "overall_passed": true,
-  "style_consistency_note": "전 5컷 모두 공식 3D/2.5D 고선명 CG 배틀 화보 스타일을 유지하면서 5가지 서로 다른 영화적 카메라 앵글(수면 로우앵글 수직 급강하, 등 뒤 오버더숄더 정면 돌진, 크레이터 전면 대치, 상공 하이앵글 나선 조감도, 초근접 성검·뇌격 직접 충돌)과 중복 0건, 4% 인화 재단 안전선 내 배치를 모두 충족함.",
+  "style_consistency_note": "자마젠타(방패왕) 세로 2:3 풀아트 홀로그램 카드 샘플 검수 완료. 배경은 100% 풀블리드이며 자마젠타 전신 및 카드 프레임·이름·기술명·능력 수치는 모두 가장자리 4% 인화 재단선 안쪽에 안전하게 배치됨.",
   "pages": [
     {
       "page_id": 1,
@@ -68,6 +68,21 @@
       "inspected_version": 1,
       "passed": true,
       "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_05_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": [],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 6,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_06_v1.png",
       "scores": {
         "pokemon_accuracy": 5,
         "christmas_concept": 5,

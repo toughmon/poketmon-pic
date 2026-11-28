@@ -39,9 +39,9 @@ Prompt: |
 
 ---
 
-## 2단계: 실물 인화 규격 후처리 (`process_image.py`)
+## 2단계: 실물 인화 규격 후처리 (`process_image.py` 및 세로형 포켓몬 카드 `render_tcg_card.py`)
 
-생성된 원시 이미지를 목표 픽셀 해상도와 `300 DPI` 무손실 `PNG`로 변환한다.
+일반 가로/세로 화보는 `process_image.py`로 목표 픽셀 해상도와 `300 DPI` 무손실 `PNG`로 변환한다.
 
 ```powershell
 python C:\project\poketmon-pic\.agents\skills\image-render-pipeline\scripts\process_image.py `
@@ -49,3 +49,14 @@ python C:\project\poketmon-pic\.agents\skills\image-render-pipeline\scripts\proc
   --output "C:\project\poketmon-pic\_workspace\02_images\processed\page_01_v1.png" `
   --preset 6x4 --dpi 300 --mode cover
 ```
+
+### 세로형 포켓몬 홀로카드(TCG) 합성 (`render_tcg_card.py`)
+포켓몬 카드 컨셉 요청 시에는 텍스트/프레임 없이 생성된 세로형 풀블리드 원화에 [render_tcg_card.py](./scripts/render_tcg_card.py)를 실행하여 가장자리 4% 인화 재단 안전선 안쪽에 **6종 홀로카드 프레임·포일 이펙트(`--holo-type`)**, **11종 실제 그래픽 속성 에너지 아이콘(한글 글자 표기 금지)**, 이름, HP, 기술명, 능력 수치를 300 DPI로 합성한다:
+
+```powershell
+python C:\project\poketmon-pic\.agents\skills\image-render-pipeline\scripts\render_tcg_card.py `
+  --input "C:\project\poketmon-pic\_workspace\02_images\raw\page_01_v1.jpg" `
+  --output "C:\project\poketmon-pic\_workspace\02_images\processed\page_01_v1.png" `
+  --holo-type royal-gold-sar --width 1200 --height 1800 --dpi 300
+```
+지원 홀로카드 종류(`--holo-type`): `royal-gold-sar`(로열 골드 SAR), `rainbow-hyper`(레인보우 하이퍼 HR), `cyber-ex-silver`(플래티넘 실버 테라 ex), `obsidian-gold-ur`(옵시디언 블랙&골드 UR), `crimson-vmax`(크림슨 플레어 VMAX), `vintage-cosmos`(빈티지 코스모스 홀로).

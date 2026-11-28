@@ -17,6 +17,7 @@ description: "스토리보드 프롬프트를 기반으로 포켓몬 크리스�
 - 작업 시작 전 반드시 `.agents/skills/image-render-pipeline/SKILL.md`를 읽고 현재 설정된 프로바이더(`builtin` 또는 외부 API 스크립트) 절차를 따른다.
 - 내장 `image-generator` 호출 시 스토리보드의 `style_anchor` + `generation_prompt` + 목표 종횡비(`aspect_ratio`) 및 인화 안전 여백 지시를 빠짐없이 브리프에 포함한다.
 - 생성 모델이 반환한 기본 해상도가 사용자 요청 해상도와 다를 수 있으므로, 반드시 `process_image.py` 후처리를 거쳐 픽셀 규격을 일치시킨다. 원본 품질 보존을 위해 JPEG 재압축을 금지하고 무손실 `PNG` 포맷을 유지한다.
+- **세로형 포켓몬 홀로카드(TCG) 제작 시**: `render_tcg_card.py`를 사용하여 가장자리 4% 인화 재단선 안쪽에 선택된 홀로카드 종류(`--holo-type`)의 프레임·포일 이펙트와 **실제 그래픽 속성 에너지 아이콘(글자 표기 금지)**, 이름, 기술명, 능력 수치를 300 DPI로 합성한다.
 
 ## 입력/출력 프로토콜
 - **입력**:

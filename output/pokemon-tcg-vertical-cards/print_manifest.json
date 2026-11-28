@@ -1,0 +1,107 @@
+{
+  "album_title": "포켓몬 홀로그램 카드 인화 컬렉션 (4×6 세로형 300 DPI)",
+  "album_subtitle": "",
+  "album_slug": "pokemon-tcg-vertical-cards",
+  "style_name": "공식 3D/2.5D 홀로그램 CG 풀아트 카드",
+  "print_spec": {
+    "target_width": 1200,
+    "target_height": 1800,
+    "aspect_ratio": "2:3",
+    "print_size_inch": "4x6 in",
+    "dpi": 300
+  },
+  "generated_at": "2026-11-29T01:47:24",
+  "pages": [
+    {
+      "page_id": 1,
+      "title": "자마젠타 ex — 로열 골드 SAR 홀로",
+      "pokemons": [
+        "자마젠타"
+      ],
+      "file_name": "01_zamazenta-ex-royal-gold-sar.png",
+      "original_rel_path": "./originals/01_zamazenta-ex-royal-gold-sar.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3157592,
+      "file_size_mb": 3.01,
+      "sha256": "fce6960bcc776f2b1e8d5764b776c08d749c8f25719de8e8dde034a19fb41582"
+    },
+    {
+      "page_id": 2,
+      "title": "자마젠타 ex — 레인보우 하이퍼 HR 홀로",
+      "pokemons": [
+        "자마젠타"
+      ],
+      "file_name": "02_zamazenta-ex-rainbow-hyper.png",
+      "original_rel_path": "./originals/02_zamazenta-ex-rainbow-hyper.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3148324,
+      "file_size_mb": 3.0,
+      "sha256": "dfccf2fd2b734fd81c942615dd40f2085d4766a0cb5a5d69366f03a387aca2fe"
+    },
+    {
+      "page_id": 3,
+      "title": "자마젠타 ex — 플래티넘 실버 테라 ex 홀로",
+      "pokemons": [
+        "자마젠타"
+      ],
+      "file_name": "03_zamazenta-ex-cyber-silver.png",
+      "original_rel_path": "./originals/03_zamazenta-ex-cyber-silver.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3160561,
+      "file_size_mb": 3.01,
+      "sha256": "02d01b481307e3107295e03fe393908a574cd18a15dbe9b1ba4cd124556ea027"
+    },
+    {
+      "page_id": 4,
+      "title": "자마젠타 ex — 옵시디언 블랙 & 골드 UR 홀로",
+      "pokemons": [
+        "자마젠타"
+      ],
+      "file_name": "04_zamazenta-ex-obsidian-gold-ur.png",
+      "original_rel_path": "./originals/04_zamazenta-ex-obsidian-gold-ur.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3072350,
+      "file_size_mb": 2.93,
+      "sha256": "d2a6a7788b305c914a11bf6b305c010553d6de6ddde33396e382b6154d7dde37"
+    },
+    {
+      "page_id": 5,
+      "title": "자마젠타 ex — 크림슨 플레어 VMAX 홀로",
+      "pokemons": [
+        "자마젠타"
+      ],
+      "file_name": "05_zamazenta-ex-crimson-vmax.png",
+      "original_rel_path": "./originals/05_zamazenta-ex-crimson-vmax.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3144233,
+      "file_size_mb": 3.0,
+      "sha256": "9f0b70dd9c91d11ed7fbc64ed6727683cc7bed6ad5158daec1ab19145e4f2f6f"
+    },
+    {
+      "page_id": 6,
+      "title": "자마젠타 ex — 빈티지 코스모스 홀로",
+      "pokemons": [
+        "자마젠타"
+      ],
+      "file_name": "06_zamazenta-ex-vintage-cosmos.png",
+      "original_rel_path": "./originals/06_zamazenta-ex-vintage-cosmos.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3150622,
+      "file_size_mb": 3.0,
+      "sha256": "003628d21492f826be96d5ac642052e8bbf4111d14e04b2fb9e349c8aa546da7"
+    }
+  ],
+  "missing_pages": []
+}

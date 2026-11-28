@@ -13,7 +13,8 @@ description: >-
 1. [style-presets.md](./references/style-presets.md) — 사진 인화용 고선명 화풍(`홀리데이 3D/2.5D 렌더링 화보`, `고밀도 애니메이션 타운 키비주얼` 등)
 2. [pokemon-visual-dict.md](./references/pokemon-visual-dict.md) — 1~9세대 포켓몬 외형 시각 묘사 사전
 3. [christmas-motifs.md](./references/christmas-motifs.md) — 크리스마스 명소 로케이션 뱅크 및 전경·중경·배경·상공 다중 레이어 배치 공식
-4. `./assets/reference_samples/ref_01.jpg` ~ `ref_06.jpg` — 목표 시각 밀도·조명·화풍 레퍼런스 샘플 6종
+4. [tcg-card-guide.md](./references/tcg-card-guide.md) — **세로형 포켓몬 홀로카드(TCG) 제작 시 필수 로드** (11종 실제 그래픽 에너지 아이콘, 6대 홀로카드 종류 프리셋, 상·하단 UI 패널을 고려한 세로 원화 구도 규칙)
+5. `./assets/reference_samples/ref_01.jpg` ~ `ref_06.jpg` — 목표 시각 밀도·조명·화풍 레퍼런스 샘플 6종
 
 ## 핵심 설계 원리
 
