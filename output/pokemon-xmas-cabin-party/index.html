@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>포켓몬 크리스마스 앨범</title>
+  <style>
+    :root {
+      --bg-deep: #13241b;
+      --bg-card: #fdf9f1;
+      --ink-main: #231f1c;
+      --ink-muted: #665d54;
+      --accent-red: #b9312c;
+      --accent-gold: #d4a24c;
+      --accent-green: #264e36;
+      --border-warm: #e6dccb;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Pretendard", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at top, #1f3b2c 0%, var(--bg-deep) 70%);
+      color: var(--bg-card);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding-bottom: 4rem;
+    }
+
+    /* 은은한 눈송이 레이어 */
+    #snow-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 10;
+      overflow: hidden;
+    }
+    .snowflake {
+      position: absolute;
+      top: -12px;
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 50%;
+      animation: snowfall linear infinite;
+    }
+    @keyframes snowfall {
+      to { transform: translateY(105vh) translateX(24px); }
+    }
+
+    header {
+      position: relative;
+      z-index: 20;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 1.5rem;
+      text-align: center;
+    }
+    .holiday-badge {
+      display: inline-block;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(212, 162, 76, 0.18);
+      border: 1px solid rgba(212, 162, 76, 0.55);
+      color: #f3d28e;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.85rem;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+      font-weight: 800;
+      color: #fffdf8;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+    .subtitle {
+      color: #d8e2dc;
+      font-size: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .spec-strip {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 1.4rem;
+    }
+    .spec-pill {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 8px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.84rem;
+      color: #eef3ef;
+    }
+
+    /* 컨트롤 툴바 */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      justify-content: center;
+      margin-top: 0.5rem;
+    }
+    .btn {
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      padding: 0.55rem 1rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.18s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .btn.active {
+      background: var(--accent-red);
+      border-color: #e25a55;
+      box-shadow: 0 4px 14px rgba(185, 49, 44, 0.45);
+    }
+    .btn-gold {
+      background: rgba(212, 162, 76, 0.22);
+      border-color: var(--accent-gold);
+      color: #ffe3a8;
+    }
+    .btn-gold.active {
+      background: var(--accent-gold);
+      color: #1d160b;
+    }
+
+    main {
+      position: relative;
+      z-index: 20;
+      max-width: 1240px;
+      margin: 1rem auto 0;
+      padding: 0 1.5rem;
+    }
+
+    /* 이미지 원본 컨테이너 + 실물 인화 재단선 오버레이 */
+    .photo-frame {
+      position: relative;
+      background: #ebe4d6;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.18);
+      cursor: zoom-in;
+    }
+    .photo-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      /* 썸네일 열화 없이 원본 파일 그대로 렌더링 */
+      image-rendering: auto;
+    }
+    .bleed-guide {
+      display: none;
+      position: absolute;
+      inset: 4%;
+      border: 2px dashed rgba(225, 45, 45, 0.9);
+      box-shadow: 0 0 0 9999px rgba(185, 49, 44, 0.14);
+      pointer-events: none;
+    }
+    .bleed-guide::after {
+      content: "실물 인화 안전 영역 (가장자리 4% 재단 예상선)";
+      position: absolute;
+      top: 6px;
+      left: 8px;
+      background: rgba(185, 49, 44, 0.9);
+      color: #fff;
+      font-size: 0.72rem;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+    body.show-bleed .bleed-guide { display: block; }
+
+    /* 북 뷰 (한 페이지씩 크게 감상) */
+    #book-view {
+      background: var(--bg-card);
+      color: var(--ink-main);
+      border-radius: 18px;
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+      border: 2px solid var(--border-warm);
+    }
+    .book-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.4rem;
+    }
+    .book-photo-wrap {
+      width: 100%;
+      max-width: 920px;
+    }
+    .book-meta {
+      width: 100%;
+      max-width: 860px;
+      text-align: center;
+    }
+    .page-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-red);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+    }
+    .page-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+      color: var(--ink-main);
+    }
+    .page-caption {
+      font-size: 1.04rem;
+      line-height: 1.65;
+      color: #3c352f;
+      margin-bottom: 0.9rem;
+    }
+    .pokemon-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+    .chip {
+      background: #efe7d8;
+      color: #4f4336;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .file-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      justify-content: center;
+      align-items: center;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--border-warm);
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+    .btn-light {
+      background: var(--accent-green);
+      color: #fff;
+      padding: 0.42rem 0.85rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+    .btn-light:hover { opacity: 0.92; }
+
+    .book-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      max-width: 860px;
+      margin-top: 0.5rem;
+    }
+    .nav-btn {
+      cursor: pointer;
+      background: #264e36;
+      color: #fff;
+      border: none;
+      padding: 0.65rem 1.2rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .page-counter { font-weight: 700; color: var(--ink-muted); }
+
+    /* 그리드 뷰 (인화 전체 시트 비교) */
+    #grid-view {
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1.5rem;
+    }
+    .grid-card {
+      background: var(--bg-card);
+      color: var(--ink-main);
+      border-radius: 14px;
+      padding: 1rem;
+      border: 1px solid var(--border-warm);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .grid-card h3 { font-size: 1.1rem; }
+    .grid-card p { font-size: 0.9rem; color: #4a423b; line-height: 1.5; flex: 1; }
+
+    /* 100% 원본 픽셀 라이트박스 모달 */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(9, 15, 12, 0.94);
+      overflow: auto;
+      padding: 2rem;
+    }
+    #lightbox.open { display: block; }
+    .lightbox-bar {
+      position: sticky;
+      top: 0;
+      z-index: 105;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(20, 34, 26, 0.92);
+      padding: 0.75rem 1.1rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      backdrop-filter: blur(8px);
+    }
+    .lightbox-canvas {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    #lightbox-img {
+      max-width: 95vw;
+      max-height: 84vh;
+      border-radius: 4px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+      cursor: zoom-in;
+    }
+    #lightbox-img.actual-pixels {
+      max-width: none;
+      max-height: none;
+      cursor: zoom-out;
+    }
+  </style>
+</head>
+<body>
+  <div id="snow-layer"></div>
+
+  <header>
+    <span class="holiday-badge">POKEMON CHRISTMAS PHOTO PRINT EDITION</span>
+    <h1 id="album-title">포켓몬 크리스마스 앨범</h1>
+    <p class="subtitle" id="album-subtitle"></p>
+    <div class="spec-strip" id="spec-strip"></div>
+
+    <div class="toolbar">
+      <button class="btn active" id="btn-book" type="button">앨범 넘겨보기</button>
+      <button class="btn" id="btn-grid" type="button">인화 시트 한눈에 보기</button>
+      <button class="btn btn-gold" id="btn-bleed" type="button">인화 재단 안전선 표시</button>
+      <button class="btn active" id="btn-snow" type="button">눈송이 효과</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="book-view">
+      <div class="book-stage">
+        <div class="book-photo-wrap">
+          <div class="photo-frame" id="book-frame" title="클릭하여 원본 확대 보기">
+            <img id="book-img" src="" alt="" />
+            <div class="bleed-guide"></div>
+          </div>
+        </div>
+
+        <div class="book-meta">
+          <div class="page-tag" id="book-tag"></div>
+          <h2 class="page-title" id="book-title"></h2>
+          <p class="page-caption" id="book-caption"></p>
+          <div class="pokemon-chips" id="book-pokemons"></div>
+          <div class="file-bar">
+            <span id="book-tech"></span>
+            <a class="btn-light" id="book-open" href="#" target="_blank" rel="noopener">원본 이미지 새창 열기</a>
+            <a class="btn-light" id="book-download" href="#" download>무손실 원본 PNG 저장</a>
+          </div>
+        </div>
+
+        <div class="book-nav">
+          <button class="nav-btn" id="prev-btn" type="button">← 이전 페이지</button>
+          <span class="page-counter" id="page-counter"></span>
+          <button class="nav-btn" id="next-btn" type="button">다음 페이지 →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="grid-view"></section>
+  </main>
+
+  <div id="lightbox">
+    <div class="lightbox-bar">
+      <span id="lightbox-info">이미지를 클릭하면 100% 실제 원본 픽셀(1:1) 크기로 전환됩니다.</span>
+      <div style="display:flex; gap:0.5rem;">
+        <a class="btn" id="lightbox-download" href="#" download>원본 PNG 다운로드</a>
+        <button class="btn active" id="lightbox-close" type="button">닫기 (ESC)</button>
+      </div>
+    </div>
+    <div class="lightbox-canvas">
+      <img id="lightbox-img" src="" alt="원본 이미지 확대" />
+    </div>
+  </div>
+
+  <script id="album-data" type="application/json">{"album_title": "눈 내리는 산장의 포켓몬 크리스마스 파티", "album_subtitle": "따뜻한 통나무 벽난로 앞에 모인 피카츄, 이브이, 딜리버드, 알로라 식스테일의 겨울 화집", "album_slug": "pokemon-xmas-cabin-party", "style_name": "따뜻한 수채화 동화책", "print_spec": {"target_width": 1800, "target_height": 1200, "aspect_ratio": "3:2", "print_size_inch": "6x4 in", "dpi": 300}, "generated_at": "2026-11-28T00:16:38", "pages": [{"page_id": 1, "page_type": "cover", "title": "눈 내리는 산장의 크리스마스 초대", "caption": "하얀 눈이 소복이 내리는 크리스마스 이브 저녁, 따뜻한 벽난로 불빛이 일렁이는 통나무 산장 거실에서 피카츄, 이브이, 딜리버드, 알로라 식스테일이 반갑게 손을 흔들며 파티로 초대해요.", "director_note": "앨범 표지 컷. 통나무 산장 돌벽난로의 황금빛 온기와 창밖의 푸른 겨울 눈발 대비를 강조하며, 네 포켓몬을 좌·중좌·중우·우로 분리 배치해 중앙 85% 안전 영역 안에 여유롭게 담는다.", "pokemons": ["피카츄", "이브이", "딜리버드", "알로라 식스테일"], "file_name": "01_cover-cabin-welcome.png", "original_rel_path": "./originals/01_cover-cabin-welcome.png", "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\01_cover-cabin-welcome.png", "width": 1800, "height": 1200, "dpi": 300, "file_size_bytes": 3712242, "file_size_mb": 3.54, "sha256": "14ec73ece0be8e2c9e7719e704a7077e37c9555be4cdc4db558e4bf7823f7b25"}, {"page_id": 2, "page_type": "inner", "title": "반짝이는 전나무 트리 꾸미기", "caption": "벽난로 옆 커다란 전나무 트리에 황금빛 꼬마전구와 빨갛고 하얀 오너먼트, 달콤한 나무열매 리스를 하나씩 걸며 설레는 마음으로 크리스마스 파티를 준비해요.", "director_note": "도입부 장면. 벽난로와 전나무 트리가 어우러진 산장 실내에서 네 포켓몬의 위치와 행동을 명확히 구분하고, 트리 꼭대기 별과 캐릭터 귀 위로도 넉넉한 통나무 천장 여백을 두어 재단 안전성을 확보한다.", "pokemons": ["피카츄", "이브이", "딜리버드", "알로라 식스테일"], "file_name": "02_tree-decorating-together.png", "original_rel_path": "./originals/02_tree-decorating-together.png", "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\02_tree-decorating-together.png", "width": 1800, "height": 1200, "dpi": 300, "file_size_bytes": 3902832, "file_size_mb": 3.72, "sha256": "3476b31e4dcf3d50385852dcdb95d29a76dc61bf4555d38856bb5ce4226e242b"}, {"page_id": 3, "page_type": "inner", "title": "달콤한 쿠키와 마시멜로 핫초코", "caption": "타닥타닥 장작 타는 소리가 들리는 벽난로 앞 낮은 통나무 탁자에 둘러앉아, 갓 구운 별 모양 진저브레드 쿠키와 폭신한 마시멜로가 동동 뜬 따뜻한 코코아를 나누어 먹어요.", "director_note": "전개부 간식 시간 장면. 벽난로를 배경 중앙에 배치하고 원형 통나무 테이블 둘레로 네 포켓몬을 좌·중좌·중우·우로 안정감 있게 둘러앉혀 따뜻한 김과 디저트의 수채화 질감을 살린다.", "pokemons": ["피카츄", "이브이", "딜리버드", "알로라 식스테일"], "file_name": "03_cozy-cocoa-and-cookies.png", "original_rel_path": "./originals/03_cozy-cocoa-and-cookies.png", "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\03_cozy-cocoa-and-cookies.png", "width": 1800, "height": 1200, "dpi": 300, "file_size_bytes": 3742897, "file_size_mb": 3.57, "sha256": "36ce38d237d80b1455a62798c81f1e01cc890908868a5fe084e1d37c270d869b"}, {"page_id": 4, "page_type": "inner", "title": "딜리버드의 깜짝 선물 보따리", "caption": "드디어 기다리던 선물 교환 시간! 산타 포켓몬 딜리버드가 하얀 보따리에서 정성껏 리본을 묶은 크리스마스 선물 상자들을 꺼내 주자 친구들 모두 기뻐하며 환호해요.", "director_note": "클라이맥스 하이라이트 장면. 화려하게 불 켜진 트리와 벽난로 조명을 배경으로 딜리버드를 중심에 세우고 친구들의 설레는 표정을 강조하되, 화면 상하좌우에 넉넉한 산장 공간 여백을 유지한다.", "pokemons": ["피카츄", "이브이", "딜리버드", "알로라 식스테일"], "file_name": "04_delibird-gift-party.png", "original_rel_path": "./originals/04_delibird-gift-party.png", "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\04_delibird-gift-party.png", "width": 1800, "height": 1200, "dpi": 300, "file_size_bytes": 3587292, "file_size_mb": 3.42, "sha256": "66fd0ed37bd051e8dae0e9f098a9928bd44080d386a6ce9de7717f448a6efca7"}, {"page_id": 5, "page_type": "inner", "title": "벽난로 앞 포근한 크리스마스 밤", "caption": "신나는 파티가 끝나고 고요하게 깊어가는 크리스마스 밤, 은은한 벽난로 불빛 아래 폭신한 양탄자에 옹기종기 모여 누운 네 친구가 행복한 미소를 지으며 꿈나라로 빠져들어요.", "director_note": "여운 있는 엔딩 장면. 조명을 차분한 벽난로 잔불 앰버 톤과 창밖의 푸른 달빛 설경으로 낮추어 평화로운 밤 분위기를 연출하고, 패치워크 러그 위 네 포켓몬 전신을 중앙 안전 영역 안에 오밀조밀 담는다.", "pokemons": ["피카츄", "이브이", "딜리버드", "알로라 식스테일"], "file_name": "05_peaceful-fireside-night.png", "original_rel_path": "./originals/05_peaceful-fireside-night.png", "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\05_peaceful-fireside-night.png", "width": 1800, "height": 1200, "dpi": 300, "file_size_bytes": 3573200, "file_size_mb": 3.41, "sha256": "b465aa0a19c826e59f59ce239106d0c4f357f6b4d7dd9596583dc10c86be231f"}], "missing_pages": []}</script>
+  <script>
+    const ALBUM = JSON.parse(document.getElementById("album-data").textContent);
+    let currentIdx = 0;
+
+    document.title = ALBUM.album_title + " — 크리스마스 웹앨범";
+    document.getElementById("album-title").textContent = ALBUM.album_title;
+    document.getElementById("album-subtitle").textContent = ALBUM.album_subtitle || "";
+
+    const specStrip = document.getElementById("spec-strip");
+    const pills = [
+      `화풍: ${ALBUM.style_name}`,
+      `인화 규격: ${ALBUM.print_spec.print_size_inch || ALBUM.print_spec.aspect_ratio}`,
+      `원본 해상도: ${ALBUM.print_spec.target_width}×${ALBUM.print_spec.target_height}px (${ALBUM.print_spec.dpi} DPI)`,
+      `총 ${ALBUM.pages.length}장 (무손실 PNG 원본 직접 노출)`
+    ];
+    pills.forEach(text => {
+      const span = document.createElement("span");
+      span.className = "spec-pill";
+      span.textContent = text;
+      specStrip.appendChild(span);
+    });
+
+    function openLightbox(page) {
+      const lb = document.getElementById("lightbox");
+      const img = document.getElementById("lightbox-img");
+      img.classList.remove("actual-pixels");
+      img.src = page.original_rel_path;
+      document.getElementById("lightbox-download").href = page.original_rel_path;
+      document.getElementById("lightbox-info").textContent =
+        `[${page.title}] ${page.width}×${page.height}px (${page.dpi} DPI 무손실 원본) — 이미지를 클릭하면 1:1 실제 픽셀 크기로 전환됩니다.`;
+      lb.classList.add("open");
+    }
+
+    document.getElementById("lightbox-img").addEventListener("click", (e) => {
+      e.target.classList.toggle("actual-pixels");
+    });
+    document.getElementById("lightbox-close").addEventListener("click", () => {
+      document.getElementById("lightbox").classList.remove("open");
+    });
+
+    function renderBookPage() {
+      const p = ALBUM.pages[currentIdx];
+      if (!p) return;
+      const img = document.getElementById("book-img");
+      img.src = p.original_rel_path;
+      img.alt = p.title;
+      document.getElementById("book-frame").onclick = () => openLightbox(p);
+
+      document.getElementById("book-tag").textContent =
+        p.page_type === "cover" ? `COVER · PAGE 01` : `PAGE ${String(p.page_id).padStart(2, "0")}`;
+      document.getElementById("book-title").textContent = p.title;
+      document.getElementById("book-caption").textContent = p.caption;
+
+      const chipWrap = document.getElementById("book-pokemons");
+      chipWrap.innerHTML = "";
+      (p.pokemons || []).forEach(mon => {
+        const s = document.createElement("span");
+        s.className = "chip";
+        s.textContent = mon;
+        chipWrap.appendChild(s);
+      });
+
+      document.getElementById("book-tech").textContent =
+        `파일: ${p.file_name} · ${p.width}×${p.height}px · ${p.dpi} DPI · ${p.file_size_mb} MB`;
+      document.getElementById("book-open").href = p.original_rel_path;
+      document.getElementById("book-download").href = p.original_rel_path;
+
+      document.getElementById("page-counter").textContent = `${currentIdx + 1} / ${ALBUM.pages.length}`;
+      document.getElementById("prev-btn").disabled = currentIdx === 0;
+      document.getElementById("next-btn").disabled = currentIdx === ALBUM.pages.length - 1;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("grid-view");
+      grid.innerHTML = "";
+      ALBUM.pages.forEach((p, idx) => {
+        const card = document.createElement("article");
+        card.className = "grid-card";
+
+        const frame = document.createElement("div");
+        frame.className = "photo-frame";
+        const img = document.createElement("img");
+        img.src = p.original_rel_path;
+        img.alt = p.title;
+        img.loading = "lazy";
+        const bleed = document.createElement("div");
+        bleed.className = "bleed-guide";
+        frame.appendChild(img);
+        frame.appendChild(bleed);
+        frame.onclick = () => openLightbox(p);
+
+        const title = document.createElement("h3");
+        title.textContent = `${String(idx + 1).padStart(2, "0")}. ${p.title}`;
+
+        const cap = document.createElement("p");
+        cap.textContent = p.caption;
+
+        const bar = document.createElement("div");
+        bar.className = "file-bar";
+        bar.style.justifyContent = "space-between";
+        const spec = document.createElement("span");
+        spec.textContent = `${p.width}×${p.height}px (${p.dpi} DPI)`;
+        const dl = document.createElement("a");
+        dl.className = "btn-light";
+        dl.href = p.original_rel_path;
+        dl.setAttribute("download", "");
+        dl.textContent = "원본 저장";
+        bar.appendChild(spec);
+        bar.appendChild(dl);
+
+        card.appendChild(frame);
+        card.appendChild(title);
+        card.appendChild(cap);
+        card.appendChild(bar);
+        grid.appendChild(card);
+      });
+    }
+
+    document.getElementById("prev-btn").onclick = () => { if (currentIdx > 0) { currentIdx--; renderBookPage(); } };
+    document.getElementById("next-btn").onclick = () => { if (currentIdx < ALBUM.pages.length - 1) { currentIdx++; renderBookPage(); } };
+
+    document.getElementById("btn-book").onclick = () => {
+      document.getElementById("book-view").style.display = "block";
+      document.getElementById("grid-view").style.display = "none";
+      document.getElementById("btn-book").classList.add("active");
+      document.getElementById("btn-grid").classList.remove("active");
+    };
+    document.getElementById("btn-grid").onclick = () => {
+      document.getElementById("book-view").style.display = "none";
+      document.getElementById("grid-view").style.display = "grid";
+      document.getElementById("btn-grid").classList.add("active");
+      document.getElementById("btn-book").classList.remove("active");
+    };
+    document.getElementById("btn-bleed").onclick = (e) => {
+      document.body.classList.toggle("show-bleed");
+      e.currentTarget.classList.toggle("active");
+    };
+
+    // 눈송이 생성 및 토글
+    const snowLayer = document.getElementById("snow-layer");
+    for (let i = 0; i < 36; i++) {
+      const f = document.createElement("div");
+      f.className = "snowflake";
+      const size = (Math.random() * 4 + 2).toFixed(1);
+      f.style.width = `${size}px`;
+      f.style.height = `${size}px`;
+      f.style.left = `${(Math.random() * 100).toFixed(1)}vw`;
+      f.style.animationDuration = `${(Math.random() * 8 + 7).toFixed(1)}s`;
+      f.style.animationDelay = `${(Math.random() * 6).toFixed(1)}s`;
+      snowLayer.appendChild(f);
+    }
+    document.getElementById("btn-snow").onclick = (e) => {
+      const hidden = snowLayer.style.display === "none";
+      snowLayer.style.display = hidden ? "block" : "none";
+      e.currentTarget.classList.toggle("active", hidden);
+    };
+
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open");
+      if (document.getElementById("book-view").style.display !== "none") {
+        if (e.key === "ArrowLeft" && currentIdx > 0) { currentIdx--; renderBookPage(); }
+        if (e.key === "ArrowRight" && currentIdx < ALBUM.pages.length - 1) { currentIdx++; renderBookPage(); }
+      }
+    });
+
+    renderBookPage();
+    renderGrid();
+  </script>
+</body>
+</html>

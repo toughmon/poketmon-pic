@@ -1,0 +1,126 @@
+{
+  "album_title": "포켓몬 레전드 & 에이스 대결 화보 컬렉션",
+  "album_subtitle": "",
+  "album_slug": "pokemon-epic-battle-showdown",
+  "style_name": "공식 3D/2.5D 고선명 CG 화보",
+  "print_spec": {
+    "target_width": 1800,
+    "target_height": 1200,
+    "aspect_ratio": "3:2",
+    "print_size_inch": "6x4 in",
+    "dpi": 300
+  },
+  "generated_at": "2026-11-28T23:40:17",
+  "pages": [
+    {
+      "page_id": 1,
+      "title": "수직 급강하 vs 대해일 로우앵글 — 메가리자몽X vs 갸라도스",
+      "pokemons": [
+        "메가리자몽X",
+        "갸라도스",
+        "거북왕",
+        "루카리오",
+        "개굴닌자",
+        "핫삼",
+        "전룡",
+        "윈디"
+      ],
+      "file_name": "01_mega-charizard-x-vs-gyarados.png",
+      "original_rel_path": "./originals/01_mega-charizard-x-vs-gyarados.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 3060332,
+      "file_size_mb": 2.92,
+      "sha256": "ff67c29ce1e6fdaf15ea5464c89708ac243c920153bc00008e54ac77ba8d535e"
+    },
+    {
+      "page_id": 2,
+      "title": "오버더숄더 천공 정면 돌진 — 뮤츠 vs 레쿠쟈 & 루기아",
+      "pokemons": [
+        "뮤츠",
+        "레쿠쟈",
+        "루기아",
+        "칠색조",
+        "디아루가",
+        "펄기아",
+        "기라티나"
+      ],
+      "file_name": "02_mewtwo-vs-rayquaza-and-lugia.png",
+      "original_rel_path": "./originals/02_mewtwo-vs-rayquaza-and-lugia.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 2898882,
+      "file_size_mb": 2.76,
+      "sha256": "c89c133ab9bde33bc9f95f6368cba2fcd28b6ed933f549df2f1b6df5136ae9e1"
+    },
+    {
+      "page_id": 3,
+      "title": "괴수와 드래곤의 대격돌 — 마기라스·한카리아스 vs 망나뇽·보만다",
+      "pokemons": [
+        "마기라스",
+        "한카리아스",
+        "망나뇽",
+        "보만다",
+        "메타그로스",
+        "팬텀",
+        "삼삼드래",
+        "초염몽"
+      ],
+      "file_name": "03_tyranitar-garchomp-vs-dragonite-salamence.png",
+      "original_rel_path": "./originals/03_tyranitar-garchomp-vs-dragonite-salamence.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 2896587,
+      "file_size_mb": 2.76,
+      "sha256": "423f0dc33005f7e360e3cb86362ec7e7267e0a65f592bfb3d65ad4ba47a2d18d"
+    },
+    {
+      "page_id": 4,
+      "title": "상공 조감도 나선 해일·용암 격돌 — 그란돈 vs 가이오가",
+      "pokemons": [
+        "그란돈",
+        "가이오가",
+        "나무킹",
+        "번치코",
+        "대짱이",
+        "밀로틱",
+        "보스로라",
+        "앱솔"
+      ],
+      "file_name": "04_groudon-vs-kyogre-cataclysm.png",
+      "original_rel_path": "./originals/04_groudon-vs-kyogre-cataclysm.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 3746129,
+      "file_size_mb": 3.57,
+      "sha256": "bf900cae14da8810d036b210b0daf00e5490f415fe985273e87a1652708e75f4"
+    },
+    {
+      "page_id": 5,
+      "title": "초근접 성검 vs 뇌격 크로스 타격 — 자시안·메가루카리오 vs 제크로무·레시라무",
+      "pokemons": [
+        "자시안",
+        "메가루카리오",
+        "제크로무",
+        "레시라무",
+        "파라블레이즈",
+        "제라오라",
+        "카디나르마",
+        "드래펄트"
+      ],
+      "file_name": "05_zacian-mega-lucario-vs-zekrom-reshiram.png",
+      "original_rel_path": "./originals/05_zacian-mega-lucario-vs-zekrom-reshiram.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 2914580,
+      "file_size_mb": 2.78,
+      "sha256": "608225f1db021564172004a3e38677d85971656031f88806f445c6252ce2b5a7"
+    }
+  ],
+  "missing_pages": []
+}

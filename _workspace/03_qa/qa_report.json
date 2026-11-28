@@ -1,0 +1,82 @@
+{
+  "album_slug": "pokemon-epic-battle-showdown",
+  "overall_passed": true,
+  "style_consistency_note": "전 5컷 모두 공식 3D/2.5D 고선명 CG 배틀 화보 스타일을 유지하면서 5가지 서로 다른 영화적 카메라 앵글(수면 로우앵글 수직 급강하, 등 뒤 오버더숄더 정면 돌진, 크레이터 전면 대치, 상공 하이앵글 나선 조감도, 초근접 성검·뇌격 직접 충돌)과 중복 0건, 4% 인화 재단 안전선 내 배치를 모두 충족함.",
+  "pages": [
+    {
+      "page_id": 1,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_01_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": [],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 2,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_02_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": [],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 3,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_03_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": [],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 4,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_04_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": [],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 5,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_05_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": [],
+      "revision_prompt": null
+    }
+  ]
+}

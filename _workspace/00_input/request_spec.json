@@ -1,0 +1,12 @@
+{
+  "album_slug": "pokemon-epic-battle-showdown",
+  "concept": "갸라도스, 메가리자몽X, 뮤츠 등 유명하고 강한 포켓몬들이 격돌하는 박진감 넘치는 대결 스냅 화보 5장",
+  "art_style": "시그니처 페인팅 아트워크 / 극장판 액션 애니메이션",
+  "page_count": 5,
+  "target_width": 1800,
+  "target_height": 1200,
+  "aspect_ratio": "3:2",
+  "print_size_inch": "6x4 in",
+  "dpi": 300,
+  "provider": "builtin"
+}

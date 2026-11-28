@@ -1,0 +1,127 @@
+{
+  "album_title": "눈 내리는 산장의 포켓몬 크리스마스 파티",
+  "album_subtitle": "따뜻한 통나무 벽난로 앞에 모인 피카츄, 이브이, 딜리버드, 알로라 식스테일의 겨울 화집",
+  "album_slug": "pokemon-xmas-cabin-party",
+  "style_name": "따뜻한 수채화 동화책",
+  "print_spec": {
+    "target_width": 1800,
+    "target_height": 1200,
+    "aspect_ratio": "3:2",
+    "print_size_inch": "6x4 in",
+    "dpi": 300
+  },
+  "generated_at": "2026-11-28T00:16:38",
+  "pages": [
+    {
+      "page_id": 1,
+      "page_type": "cover",
+      "title": "눈 내리는 산장의 크리스마스 초대",
+      "caption": "하얀 눈이 소복이 내리는 크리스마스 이브 저녁, 따뜻한 벽난로 불빛이 일렁이는 통나무 산장 거실에서 피카츄, 이브이, 딜리버드, 알로라 식스테일이 반갑게 손을 흔들며 파티로 초대해요.",
+      "director_note": "앨범 표지 컷. 통나무 산장 돌벽난로의 황금빛 온기와 창밖의 푸른 겨울 눈발 대비를 강조하며, 네 포켓몬을 좌·중좌·중우·우로 분리 배치해 중앙 85% 안전 영역 안에 여유롭게 담는다.",
+      "pokemons": [
+        "피카츄",
+        "이브이",
+        "딜리버드",
+        "알로라 식스테일"
+      ],
+      "file_name": "01_cover-cabin-welcome.png",
+      "original_rel_path": "./originals/01_cover-cabin-welcome.png",
+      "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\01_cover-cabin-welcome.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 3712242,
+      "file_size_mb": 3.54,
+      "sha256": "14ec73ece0be8e2c9e7719e704a7077e37c9555be4cdc4db558e4bf7823f7b25"
+    },
+    {
+      "page_id": 2,
+      "page_type": "inner",
+      "title": "반짝이는 전나무 트리 꾸미기",
+      "caption": "벽난로 옆 커다란 전나무 트리에 황금빛 꼬마전구와 빨갛고 하얀 오너먼트, 달콤한 나무열매 리스를 하나씩 걸며 설레는 마음으로 크리스마스 파티를 준비해요.",
+      "director_note": "도입부 장면. 벽난로와 전나무 트리가 어우러진 산장 실내에서 네 포켓몬의 위치와 행동을 명확히 구분하고, 트리 꼭대기 별과 캐릭터 귀 위로도 넉넉한 통나무 천장 여백을 두어 재단 안전성을 확보한다.",
+      "pokemons": [
+        "피카츄",
+        "이브이",
+        "딜리버드",
+        "알로라 식스테일"
+      ],
+      "file_name": "02_tree-decorating-together.png",
+      "original_rel_path": "./originals/02_tree-decorating-together.png",
+      "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\02_tree-decorating-together.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 3902832,
+      "file_size_mb": 3.72,
+      "sha256": "3476b31e4dcf3d50385852dcdb95d29a76dc61bf4555d38856bb5ce4226e242b"
+    },
+    {
+      "page_id": 3,
+      "page_type": "inner",
+      "title": "달콤한 쿠키와 마시멜로 핫초코",
+      "caption": "타닥타닥 장작 타는 소리가 들리는 벽난로 앞 낮은 통나무 탁자에 둘러앉아, 갓 구운 별 모양 진저브레드 쿠키와 폭신한 마시멜로가 동동 뜬 따뜻한 코코아를 나누어 먹어요.",
+      "director_note": "전개부 간식 시간 장면. 벽난로를 배경 중앙에 배치하고 원형 통나무 테이블 둘레로 네 포켓몬을 좌·중좌·중우·우로 안정감 있게 둘러앉혀 따뜻한 김과 디저트의 수채화 질감을 살린다.",
+      "pokemons": [
+        "피카츄",
+        "이브이",
+        "딜리버드",
+        "알로라 식스테일"
+      ],
+      "file_name": "03_cozy-cocoa-and-cookies.png",
+      "original_rel_path": "./originals/03_cozy-cocoa-and-cookies.png",
+      "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\03_cozy-cocoa-and-cookies.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 3742897,
+      "file_size_mb": 3.57,
+      "sha256": "36ce38d237d80b1455a62798c81f1e01cc890908868a5fe084e1d37c270d869b"
+    },
+    {
+      "page_id": 4,
+      "page_type": "inner",
+      "title": "딜리버드의 깜짝 선물 보따리",
+      "caption": "드디어 기다리던 선물 교환 시간! 산타 포켓몬 딜리버드가 하얀 보따리에서 정성껏 리본을 묶은 크리스마스 선물 상자들을 꺼내 주자 친구들 모두 기뻐하며 환호해요.",
+      "director_note": "클라이맥스 하이라이트 장면. 화려하게 불 켜진 트리와 벽난로 조명을 배경으로 딜리버드를 중심에 세우고 친구들의 설레는 표정을 강조하되, 화면 상하좌우에 넉넉한 산장 공간 여백을 유지한다.",
+      "pokemons": [
+        "피카츄",
+        "이브이",
+        "딜리버드",
+        "알로라 식스테일"
+      ],
+      "file_name": "04_delibird-gift-party.png",
+      "original_rel_path": "./originals/04_delibird-gift-party.png",
+      "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\04_delibird-gift-party.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 3587292,
+      "file_size_mb": 3.42,
+      "sha256": "66fd0ed37bd051e8dae0e9f098a9928bd44080d386a6ce9de7717f448a6efca7"
+    },
+    {
+      "page_id": 5,
+      "page_type": "inner",
+      "title": "벽난로 앞 포근한 크리스마스 밤",
+      "caption": "신나는 파티가 끝나고 고요하게 깊어가는 크리스마스 밤, 은은한 벽난로 불빛 아래 폭신한 양탄자에 옹기종기 모여 누운 네 친구가 행복한 미소를 지으며 꿈나라로 빠져들어요.",
+      "director_note": "여운 있는 엔딩 장면. 조명을 차분한 벽난로 잔불 앰버 톤과 창밖의 푸른 달빛 설경으로 낮추어 평화로운 밤 분위기를 연출하고, 패치워크 러그 위 네 포켓몬 전신을 중앙 안전 영역 안에 오밀조밀 담는다.",
+      "pokemons": [
+        "피카츄",
+        "이브이",
+        "딜리버드",
+        "알로라 식스테일"
+      ],
+      "file_name": "05_peaceful-fireside-night.png",
+      "original_rel_path": "./originals/05_peaceful-fireside-night.png",
+      "original_abs_path": "C:\\project\\poketmon-pic\\output\\pokemon-xmas-cabin-party\\originals\\05_peaceful-fireside-night.png",
+      "width": 1800,
+      "height": 1200,
+      "dpi": 300,
+      "file_size_bytes": 3573200,
+      "file_size_mb": 3.41,
+      "sha256": "b465aa0a19c826e59f59ce239106d0c4f357f6b4d7dd9596583dc10c86be231f"
+    }
+  ],
+  "missing_pages": []
+}
