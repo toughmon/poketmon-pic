@@ -1,0 +1,488 @@
+{
+  "provider": "builtin",
+  "cast_mode": "solo",
+  "preset": "4x6",
+  "dpi": 300,
+  "pages": [
+    {
+      "page_id": 1,
+      "raw_path": "_workspace/02_images/raw/page_01_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_01_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_01_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3194590,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_01_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3194590,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 2,
+      "raw_path": "_workspace/02_images/raw/page_02_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_02_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_02_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3372999,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_02_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3372999,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 3,
+      "raw_path": "_workspace/02_images/raw/page_03_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_03_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_03_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3174394,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_03_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3174394,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 4,
+      "raw_path": "_workspace/02_images/raw/page_04_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_04_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_04_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3386131,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_04_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3386131,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 5,
+      "raw_path": "_workspace/02_images/raw/page_05_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_05_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_05_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3196446,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_05_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3196446,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 6,
+      "raw_path": "_workspace/02_images/raw/page_06_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_06_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_06_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3377130,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_06_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3377130,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 7,
+      "raw_path": "_workspace/02_images/raw/page_07_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_07_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_07_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3081209,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_07_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3081209,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 8,
+      "raw_path": "_workspace/02_images/raw/page_08_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_08_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_08_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3366109,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_08_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3366109,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 9,
+      "raw_path": "_workspace/02_images/raw/page_09_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_09_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_09_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3109479,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_09_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 3109479,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    },
+    {
+      "page_id": 10,
+      "raw_path": "_workspace/02_images/raw/page_10_v1.jpg",
+      "processed_path": "_workspace/02_images/processed/page_10_v1.png",
+      "process_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_10_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 2915475,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        },
+        "source_width": 848,
+        "source_height": 1264,
+        "resize_mode": "cover"
+      },
+      "verify_result": {
+        "valid": true,
+        "path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_10_v1.png",
+        "format": "PNG",
+        "color_mode": "RGB",
+        "actual_width": 1200,
+        "actual_height": 1800,
+        "aspect_ratio": "2:3",
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "estimated_print_size": "4.0x6.0 in",
+        "file_size_bytes": 2915475,
+        "checks": {
+          "format_is_png": true,
+          "dimensions_match": true,
+          "dpi_match": true
+        }
+      }
+    }
+  ]
+}

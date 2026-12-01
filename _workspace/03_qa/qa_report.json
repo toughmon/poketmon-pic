@@ -1,96 +1,167 @@
 {
-  "album_slug": "pokemon-tcg-vertical-cards",
+  "album_slug": "pokemon-mega-evolution-10",
+  "cast_mode": "solo",
   "overall_passed": true,
-  "style_consistency_note": "자마젠타(방패왕) 세로 2:3 풀아트 홀로그램 카드 샘플 검수 완료. 배경은 100% 풀블리드이며 자마젠타 전신 및 카드 프레임·이름·기술명·능력 수치는 모두 가장자리 4% 인화 재단선 안쪽에 안전하게 배치됨.",
+  "style_consistency_note": "전 10컷 모두 단독(solo) 모드 순수성 100% 통과 — 각 이미지에 지정된 메가진화 포켓몬 단 1마리만 등장하며 다른 포켓몬이나 배경 엑스트라가 전혀 없음. 극장판 페스티브 애니메이션 스타일의 선명한 셀화 라인워크와 따뜻한 겨울·크리스마스 조명 톤도 전 컷 일관되게 유지됨.",
   "pages": [
     {
       "page_id": 1,
       "inspected_version": 1,
       "passed": true,
-      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_01_v1.png",
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_01_v1.png",
       "scores": {
         "pokemon_accuracy": 5,
+        "solo_purity": 5,
         "christmas_concept": 5,
         "style_consistency": 5,
         "print_bleed_safety": 5,
         "technical_spec": 5
       },
-      "issues": [],
+      "issues": ["원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
       "revision_prompt": null
     },
     {
       "page_id": 2,
       "inspected_version": 1,
       "passed": true,
-      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_02_v1.png",
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_02_v1.png",
       "scores": {
         "pokemon_accuracy": 5,
+        "solo_purity": 5,
         "christmas_concept": 5,
         "style_consistency": 5,
         "print_bleed_safety": 5,
         "technical_spec": 5
       },
-      "issues": [],
+      "issues": ["원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
       "revision_prompt": null
     },
     {
       "page_id": 3,
       "inspected_version": 1,
       "passed": true,
-      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_03_v1.png",
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_03_v1.png",
       "scores": {
         "pokemon_accuracy": 5,
+        "solo_purity": 5,
         "christmas_concept": 5,
         "style_consistency": 5,
-        "print_bleed_safety": 5,
+        "print_bleed_safety": 4,
         "technical_spec": 5
       },
-      "issues": [],
+      "issues": ["메가가디안 우측 하단 드레스 끝자락이 우측 약 2.5% 지점에 위치(잘림 없음)", "원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
       "revision_prompt": null
     },
     {
       "page_id": 4,
       "inspected_version": 1,
       "passed": true,
-      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_04_v1.png",
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_04_v1.png",
       "scores": {
         "pokemon_accuracy": 5,
+        "solo_purity": 5,
         "christmas_concept": 5,
         "style_consistency": 5,
-        "print_bleed_safety": 5,
+        "print_bleed_safety": 4,
         "technical_spec": 5
       },
-      "issues": [],
+      "issues": ["메가레쿠쟈 우측 상단 황금 에너지 리본 끝이 우측 약 3% 지점에 위치(잘림 없음)", "원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
       "revision_prompt": null
     },
     {
       "page_id": 5,
       "inspected_version": 1,
       "passed": true,
-      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_05_v1.png",
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_05_v1.png",
       "scores": {
         "pokemon_accuracy": 5,
+        "solo_purity": 5,
         "christmas_concept": 5,
         "style_consistency": 5,
         "print_bleed_safety": 5,
         "technical_spec": 5
       },
-      "issues": [],
+      "issues": ["원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
       "revision_prompt": null
     },
     {
       "page_id": 6,
       "inspected_version": 1,
       "passed": true,
-      "approved_image_path": "C:/project/poketmon-pic/_workspace/02_images/processed/page_06_v1.png",
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_06_v1.png",
       "scores": {
         "pokemon_accuracy": 5,
+        "solo_purity": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 4,
+        "technical_spec": 5
+      },
+      "issues": ["메가번치코 우측 불꽃 리본 끝이 우측 약 2.5% 지점에 위치(잘림 없음)", "원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 7,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_07_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "solo_purity": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 4,
+        "technical_spec": 5
+      },
+      "issues": ["메가갸라도스 우측 흰 수염 끝이 우측 약 2~3% 지점에 위치(잘림 없음)", "원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 8,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_08_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "solo_purity": 5,
         "christmas_concept": 5,
         "style_consistency": 5,
         "print_bleed_safety": 5,
         "technical_spec": 5
       },
-      "issues": [],
+      "issues": ["원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 9,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_09_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "solo_purity": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": ["원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
+      "revision_prompt": null
+    },
+    {
+      "page_id": 10,
+      "inspected_version": 1,
+      "passed": true,
+      "approved_image_path": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/_workspace/02_images/processed/page_10_v1.png",
+      "scores": {
+        "pokemon_accuracy": 5,
+        "solo_purity": 5,
+        "christmas_concept": 5,
+        "style_consistency": 5,
+        "print_bleed_safety": 5,
+        "technical_spec": 5
+      },
+      "issues": ["원본 848x1264 → 1200x1800 업스케일(약 1.42x, 실효 DPI ~211)"],
       "revision_prompt": null
     }
   ]

@@ -1,6 +1,8 @@
 # 임시 백업 및 파이썬 캐시 제외
 _workspace_prev_*/
+_workspace_ensemble_backup_*/
 output/*_prev_*/
+.last_validation.json
 __pycache__/
 *.pyc
 .DS_Store

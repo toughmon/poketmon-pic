@@ -1,0 +1,39 @@
+{
+  "storyboard-auto-validator": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/validate_storyboard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "album-build-qa-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/gate_album_build.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "qa-loop-guard": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/qa_loop_guard.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

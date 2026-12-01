@@ -1,0 +1,167 @@
+{
+  "album_title": "메가진화 포켓몬 10선 단독 컬렉션",
+  "album_subtitle": "",
+  "album_slug": "pokemon-mega-evolution-10",
+  "style_name": "극장판 페스티브 애니메이션",
+  "print_spec": {
+    "target_width": 1200,
+    "target_height": 1800,
+    "aspect_ratio": "2:3",
+    "print_size_inch": "4x6 in",
+    "dpi": 300
+  },
+  "generated_at": "2026-12-01T15:36:04",
+  "pages": [
+    {
+      "page_id": 1,
+      "title": "메가리자몽 X — 설산 화롯가 불꽃 광장",
+      "pokemons": [
+        "메가리자몽 X"
+      ],
+      "file_name": "01_mega-charizard-x-volcano-plaza.png",
+      "original_rel_path": "./originals/01_mega-charizard-x-volcano-plaza.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3194590,
+      "file_size_mb": 3.05,
+      "sha256": "925be1e3b1937ef8738f619097fc702cdbe645091f5ab6f061517e53776d60b2"
+    },
+    {
+      "page_id": 2,
+      "title": "메가루카리오 — 오로라 아이스링크 파동",
+      "pokemons": [
+        "메가루카리오"
+      ],
+      "file_name": "02_mega-lucario-aurora-ice-rink.png",
+      "original_rel_path": "./originals/02_mega-lucario-aurora-ice-rink.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3372999,
+      "file_size_mb": 3.22,
+      "sha256": "0d3e47c3b9dc46fc11d81bd1d002b084288b7877a6b68bea66acd26c6b712bd2"
+    },
+    {
+      "page_id": 3,
+      "title": "메가가디안 — 크리스마스 대성당 무도회",
+      "pokemons": [
+        "메가가디안"
+      ],
+      "file_name": "03_mega-gardevoir-cathedral-ballroom.png",
+      "original_rel_path": "./originals/03_mega-gardevoir-cathedral-ballroom.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3174394,
+      "file_size_mb": 3.03,
+      "sha256": "655546020eff503d343eed9d259cb1e61d8ea01413cb85d618681ad4443f949e"
+    },
+    {
+      "page_id": 4,
+      "title": "메가레쿠쟈 — 별빛 오로라 천문대",
+      "pokemons": [
+        "메가레쿠쟈"
+      ],
+      "file_name": "04_mega-rayquaza-starry-sky-observatory.png",
+      "original_rel_path": "./originals/04_mega-rayquaza-starry-sky-observatory.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3386131,
+      "file_size_mb": 3.23,
+      "sha256": "f29618bd08568a0df3d5c360fb00a60ef034f033888fca1c14f171bc33991c56"
+    },
+    {
+      "page_id": 5,
+      "title": "메가팬텀 — 고딕 야시장 크리스마스",
+      "pokemons": [
+        "메가팬텀"
+      ],
+      "file_name": "05_mega-gengar-halloween-xmas-town.png",
+      "original_rel_path": "./originals/05_mega-gengar-halloween-xmas-town.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3196446,
+      "file_size_mb": 3.05,
+      "sha256": "d46d4210c9f889552e347329108ed92da01ceb5f96094397d1e926cfe837199f"
+    },
+    {
+      "page_id": 6,
+      "title": "메가번치코 — 설원 등불 축제 무대",
+      "pokemons": [
+        "메가번치코"
+      ],
+      "file_name": "06_mega-blaziken-lantern-festival.png",
+      "original_rel_path": "./originals/06_mega-blaziken-lantern-festival.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3377130,
+      "file_size_mb": 3.22,
+      "sha256": "dfd8b11f99c4c68dc2cebd18ea6d314db88b1c104d710939383626a952d28cd8"
+    },
+    {
+      "page_id": 7,
+      "title": "메가갸라도스 — 얼어붙은 항구 등대 축제",
+      "pokemons": [
+        "메가갸라도스"
+      ],
+      "file_name": "07_mega-gyarados-frozen-harbor.png",
+      "original_rel_path": "./originals/07_mega-gyarados-frozen-harbor.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3081209,
+      "file_size_mb": 2.94,
+      "sha256": "412dcf36675f3b4fb03dce1eac8d2e3c186b2c3a91f4a420077fb8a3fc423a41"
+    },
+    {
+      "page_id": 8,
+      "title": "메가뮤츠 Y — 크리스탈 도서관 에스퍼 트리",
+      "pokemons": [
+        "메가뮤츠 Y"
+      ],
+      "file_name": "08_mega-mewtwo-y-crystal-library.png",
+      "original_rel_path": "./originals/08_mega-mewtwo-y-crystal-library.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3366109,
+      "file_size_mb": 3.21,
+      "sha256": "d84fdded62a2c2f3f35c0c0338ea5d10fbd3ea0b16cb3a3d3534daa8037f692b"
+    },
+    {
+      "page_id": 9,
+      "title": "메가메타그로스 — 시계탑 산타 공방",
+      "pokemons": [
+        "메가메타그로스"
+      ],
+      "file_name": "09_mega-metagross-clockwork-factory.png",
+      "original_rel_path": "./originals/09_mega-metagross-clockwork-factory.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 3109479,
+      "file_size_mb": 2.97,
+      "sha256": "ae16af7a086738ee2b1f4e382ec8699dd70552cd9e7a90ac71c1a2e51f6efc4b"
+    },
+    {
+      "page_id": 10,
+      "title": "메가입치트 — 통나무 베이커리 크리스마스 티타임",
+      "pokemons": [
+        "메가입치트"
+      ],
+      "file_name": "10_mega-mawile-bakery-chalet.png",
+      "original_rel_path": "./originals/10_mega-mawile-bakery-chalet.png",
+      "width": 1200,
+      "height": 1800,
+      "dpi": 300,
+      "file_size_bytes": 2915475,
+      "file_size_mb": 2.78,
+      "sha256": "61527b3a63130e6f07ef708967f9a200554abe1a2e34b96354909475ee171b03"
+    }
+  ],
+  "missing_pages": []
+}

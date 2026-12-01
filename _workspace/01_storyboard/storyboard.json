@@ -1,8 +1,10 @@
 {
-  "album_title": "포켓몬 홀로그램 카드 인화 컬렉션 (4×6 세로형 300 DPI)",
-  "album_subtitle": "",
-  "album_slug": "pokemon-tcg-vertical-cards",
-  "style_name": "공식 3D/2.5D 홀로그램 CG 풀아트 카드",
+  "album_title": "메가진화 포켓몬 10선 단독 컬렉션",
+  "album_slug": "pokemon-mega-evolution-10",
+  "cast_mode": "solo",
+  "style_name": "극장판 페스티브 애니메이션",
+  "style_anchor": "High-budget official Pokemon movie festive anime key visual illustration, crisp clean cel-shaded character linework with rich luminous painted winter backgrounds, sparkling falling snow, warm glowing shop windows and Christmas tree lights, vibrant saturated colors, crystal-clear expressive solo character showcase.",
+  "negative_constraints": "Full-bleed edge-to-edge composition filling 100% of the canvas, wide pulled-back framing with a 10% character-free background margin along the top, bottom, left, and right edges so no Pokemon body part, ear tip, tail, wing, or tree star touches the outer 4% photo print trim line, no cut-off or half-cropped Pokemon at the edges, no white border, no frame margin, no text, no watermark, no deformed anatomy, strictly NO other Pokemon, NO background Pokemon, NO extra creatures, NO crowd.",
   "print_spec": {
     "target_width": 1200,
     "target_height": 1800,
@@ -13,69 +15,113 @@
   "pages": [
     {
       "page_id": 1,
-      "slug": "zamazenta-ex-royal-gold-sar",
-      "title": "자마젠타 ex — 로열 골드 SAR 홀로",
-      "pokemons": [
-        "자마젠타"
-      ],
+      "slug": "mega-charizard-x-volcano-plaza",
+      "title": "메가리자몽 X — 설산 화롯가 불꽃 광장",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_01.jpg",
+      "pokemons": ["메가리자몽 X"],
       "target_width": 1200,
       "target_height": 1800,
-      "aspect_ratio": "2:3"
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Charizard X in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. In a festive snow-covered mountain stone plaza lit by warm golden Christmas garlands, glowing streetlamps, a decorated pine tree, and a glowing stone hearth, a single Mega Charizard X (charcoal-black dragon body, sky-blue underbelly, spiked shoulders, and bright blue flames blazing from the corners of its mouth and tail tip) stands majestically in the center spreading its jagged wings as the sole hero of the scene. Full-bleed crisp background extending normally to all four edges, while keeping Mega Charizard X (including its wings, horns, and tail flame) strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for snowy plaza walls, pine trees, and winter night sky so nothing is clipped by the 4% photo print trim line."
     },
     {
       "page_id": 2,
-      "slug": "zamazenta-ex-rainbow-hyper",
-      "title": "자마젠타 ex — 레인보우 하이퍼 HR 홀로",
-      "pokemons": [
-        "자마젠타"
-      ],
+      "slug": "mega-lucario-aurora-ice-rink",
+      "title": "메가루카리오 — 오로라 아이스링크 파동",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_02.jpg",
+      "pokemons": ["메가루카리오"],
       "target_width": 1200,
       "target_height": 1800,
-      "aspect_ratio": "2:3"
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Lucario in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. On an empty sparkling frozen aurora ice rink bordered by snow-laden pine trees, glowing lampposts, and festive wooden market stalls, a single Mega Lucario (sleek blue-and-black jackal fighter with golden chest fur, red-tipped dreadlock-like aura appendages, and black-and-crimson spiked gauntlets and legs) strikes a dynamic mid-skate pose in the center, radiating a luminous cyan aura ring. Full-bleed crisp background extending normally to all four edges, while keeping Mega Lucario (including its aura appendages and feet) strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for pine trees, empty wooden stalls, and aurora sky so nothing is clipped by the 4% photo print trim line."
     },
     {
       "page_id": 3,
-      "slug": "zamazenta-ex-cyber-silver",
-      "title": "자마젠타 ex — 플래티넘 실버 테라 ex 홀로",
-      "pokemons": [
-        "자마젠타"
-      ],
+      "slug": "mega-gardevoir-cathedral-ballroom",
+      "title": "메가가디안 — 크리스마스 대성당 무도회",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_03.jpg",
+      "pokemons": ["메가가디안"],
       "target_width": 1200,
       "target_height": 1800,
-      "aspect_ratio": "2:3"
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Gardevoir in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. Inside a grand snow-dusted glass conservatory ballroom decorated with a towering golden Christmas tree, wrapped gift boxes, and crystal chandeliers, a single Mega Gardevoir (wearing a billowing pure-white layered ballgown dress, emerald-green bob hair, white elbow-length gloves, and a dual-layered pink chest horn) floats gracefully in the center bathed in warm starlight. Full-bleed crisp background extending normally to all four edges, while keeping Mega Gardevoir strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for glass arches, pillars, and snowy night scenery so nothing is clipped by the 4% photo print trim line."
     },
     {
       "page_id": 4,
-      "slug": "zamazenta-ex-obsidian-gold-ur",
-      "title": "자마젠타 ex — 옵시디언 블랙 & 골드 UR 홀로",
-      "pokemons": [
-        "자마젠타"
-      ],
+      "slug": "mega-rayquaza-starry-sky-observatory",
+      "title": "메가레쿠쟈 — 별빛 오로라 천문대",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_04.jpg",
+      "pokemons": ["메가레쿠쟈"],
       "target_width": 1200,
       "target_height": 1800,
-      "aspect_ratio": "2:3"
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Rayquaza in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. High above a snow-capped alpine observatory terrace with warm golden string lights and a decorated pine tree below, a single Mega Rayquaza (majestic emerald-green serpentine sky dragon with black-and-gold armored scales, glowing golden delta energy ribbons trailing from its jaw and tail) coils dynamically through the center starry aurora sky. Full-bleed crisp background extending normally to all four edges, while keeping Mega Rayquaza (including its golden energy ribbons and tail) strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for starry aurora sky, snow-capped peaks, and observatory walls so nothing is clipped by the 4% photo print trim line."
     },
     {
       "page_id": 5,
-      "slug": "zamazenta-ex-crimson-vmax",
-      "title": "자마젠타 ex — 크림슨 플레어 VMAX 홀로",
-      "pokemons": [
-        "자마젠타"
-      ],
+      "slug": "mega-gengar-halloween-xmas-town",
+      "title": "메가팬텀 — 고딕 야시장 크리스마스",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_05.jpg",
+      "pokemons": ["메가팬텀"],
       "target_width": 1200,
       "target_height": 1800,
-      "aspect_ratio": "2:3"
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Gengar in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. In a charming cobblestone European winter night market illuminated by purple and warm amber Christmas fairy lights, snow-covered timber houses, and glowing wreaths, a single Mega Gengar (deep violet-purple lower body sinking into the cobblestones, massive spiked forelimbs, wide mischievous grin, and a glowing golden third eye on its forehead) rises dramatically in the center of the empty square. Full-bleed crisp background extending normally to all four edges, while keeping Mega Gengar strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for timber facades, lampposts, and snowy cobblestones so nothing is clipped by the 4% photo print trim line."
     },
     {
       "page_id": 6,
-      "slug": "zamazenta-ex-vintage-cosmos",
-      "title": "자마젠타 ex — 빈티지 코스모스 홀로",
-      "pokemons": [
-        "자마젠타"
-      ],
+      "slug": "mega-blaziken-lantern-festival",
+      "title": "메가번치코 — 설원 등불 축제 무대",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_06.jpg",
+      "pokemons": ["메가번치코"],
       "target_width": 1200,
       "target_height": 1800,
-      "aspect_ratio": "2:3"
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Blaziken in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. On a snowy wooden festival stage framed by glowing red-and-gold paper lanterns, evergreen wreaths, and snow-covered pines, a single Mega Blaziken (tall dark-red and cream martial-arts bird Pokemon with a sharp V-shaped crest and long blazing fiery ribbons streaming from its wrists) strikes a powerful fiery martial-arts stance in the center of the stage. Full-bleed crisp background extending normally to all four edges, while keeping Mega Blaziken (including its crest and flame ribbons) strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for snowy pine trees, wooden eaves, and night sky so nothing is clipped by the 4% photo print trim line."
+    },
+    {
+      "page_id": 7,
+      "slug": "mega-gyarados-frozen-harbor",
+      "title": "메가갸라도스 — 얼어붙은 항구 등대 축제",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_01.jpg",
+      "pokemons": ["메가갸라도스"],
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Gyarados in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. In a festive snowy harbor bay beside a striped lighthouse wrapped in twinkling Christmas lights and snow-covered coastal cottages, a single Mega Gyarados (massive, thick-bodied navy-blue and crimson-red armored sea dragon with large spiky dorsal fins and long white barbels) breaches powerfully out of the icy central water amid glowing festive reflections. Full-bleed crisp background extending normally to all four edges, while keeping Mega Gyarados (including its fins and barbels) strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for snowy piers, harbor water, and winter night sky so nothing is clipped by the 4% photo print trim line."
+    },
+    {
+      "page_id": 8,
+      "slug": "mega-mewtwo-y-crystal-library",
+      "title": "메가뮤츠 Y — 크리스탈 도서관 에스퍼 트리",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_03.jpg",
+      "pokemons": ["메가뮤츠 Y"],
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Mewtwo Y in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. Inside a towering winter crystal library with arched stained-glass windows, tall bookshelves, and a glowing Christmas tree adorned with floating ornaments, a single Mega Mewtwo Y (sleek white-and-violet psychic form with a long flowing lavender head-tail, glowing purple eyes, and a floating violet halo ring) levitates serenely in the center, using psychic energy to float golden star ornaments. Full-bleed crisp background extending normally to all four edges, while keeping Mega Mewtwo Y strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for bookshelves, crystal pillars, and carpeted floor so nothing is clipped by the 4% photo print trim line."
+    },
+    {
+      "page_id": 9,
+      "slug": "mega-metagross-clockwork-factory",
+      "title": "메가메타그로스 — 시계탑 산타 공방",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_04.jpg",
+      "pokemons": ["메가메타그로스"],
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Metagross in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. Inside a warm brass-and-wood clockwork Santa toy workshop with giant glowing gears, festive red ribbons, and stacks of wrapped holiday presents on a central workbench, a single Mega Metagross (floating metallic silver-blue supercomputer titan with a bold golden X-cross on its face, four massive front claws and four tucked rear limbs) hovers majestically in the center. Full-bleed crisp background extending normally to all four edges, while keeping Mega Metagross strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for wooden shelves, brass gears, and workshop walls so nothing is clipped by the 4% photo print trim line."
+    },
+    {
+      "page_id": 10,
+      "slug": "mega-mawile-bakery-chalet",
+      "title": "메가입치트 — 통나무 베이커리 크리스마스 티타임",
+      "reference_image": "/Users/lhs/orca/workspaces/poketmon-pic/bramble/.agents/skills/album-concept-designer/assets/reference_samples/ref_02.jpg",
+      "pokemons": ["메가입치트"],
+      "target_width": 1200,
+      "target_height": 1800,
+      "aspect_ratio": "2:3",
+      "generation_prompt": "SOLO CHARACTER SCENE: Feature ONLY a single Mega Mawile in the entire frame. Strictly NO other Pokemon, NO background creatures, NO extra companions, NO crowd. Inside a cozy snow-covered log cabin bakery filled with warm fireplace glow, a decorated Christmas tree, gingerbread houses, and frosted strawberry shortcakes on a central wooden table, a single Mega Mawile (petite yellow-and-black fairy/steel Pokemon wearing a pink hakama-like lower skirt with two symmetrical giant black toothed steel jaws sprouting from the back of its head) stands proudly in the center holding a tray of Christmas cakes. Full-bleed crisp background extending normally to all four edges, while keeping Mega Mawile strictly inward inside the central 85% print-safe zone. Keep the outer 8% edges exclusively for wooden shelves, fireplace stone, and log walls so nothing is clipped by the 4% photo print trim line."
     }
   ]
 }

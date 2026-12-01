@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>포켓몬 크리스마스 인화 원본 갤러리</title>
+  <style>
+    :root {
+      --bg-main: #0f171e;
+      --bg-panel: #182430;
+      --border-line: rgba(255, 255, 255, 0.12);
+      --text-primary: #f5f8fa;
+      --text-muted: #9fb0c2;
+      --accent: #e04646;
+      --accent-gold: #ebb85e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Pretendard", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding-bottom: 4rem;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(15, 23, 30, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-line);
+      padding: 1rem 1.5rem;
+    }
+    .header-inner {
+      max-width: 1600px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .title-group h1 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .spec-summary {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .btn {
+      cursor: pointer;
+      border: 1px solid var(--border-line);
+      background: var(--bg-panel);
+      color: var(--text-primary);
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { border-color: rgba(255, 255, 255, 0.35); }
+    .btn.active {
+      background: var(--accent);
+      border-color: #ff6b6b;
+      color: #fff;
+    }
+    .btn-bleed.active {
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: #161209;
+    }
+
+    main {
+      max-width: 1600px;
+      margin: 1.75rem auto 0;
+      padding: 0 1.5rem;
+    }
+
+    #gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+    #gallery.single-col {
+      grid-template-columns: minmax(0, 1280px);
+      justify-content: center;
+      gap: 2.25rem;
+    }
+    @media (max-width: 960px) {
+      #gallery { grid-template-columns: 1fr; }
+    }
+
+    .photo-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-line);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
+    }
+    .photo-wrap {
+      position: relative;
+      background: #0a1015;
+      cursor: zoom-in;
+    }
+    .photo-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .bleed-overlay {
+      display: none;
+      position: absolute;
+      inset: 4%;
+      border: 2px dashed rgba(255, 75, 75, 0.92);
+      box-shadow: 0 0 0 9999px rgba(224, 70, 70, 0.16);
+      pointer-events: none;
+    }
+    .bleed-overlay::after {
+      content: "인화 재단 안전선 (가장자리 4%)";
+      position: absolute;
+      top: 6px;
+      left: 8px;
+      background: rgba(224, 70, 70, 0.92);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+    body.show-bleed .bleed-overlay { display: block; }
+
+    .photo-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+    .photo-label {
+      color: var(--text-primary);
+      font-weight: 700;
+      margin-right: 0.5rem;
+    }
+    .actions {
+      display: flex;
+      gap: 0.45rem;
+    }
+    .btn-sm {
+      padding: 0.36rem 0.72rem;
+      font-size: 0.78rem;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-primary);
+      text-decoration: none;
+      border: 1px solid var(--border-line);
+      font-weight: 600;
+    }
+    .btn-sm:hover { background: rgba(255, 255, 255, 0.16); }
+
+    /* 1:1 원본 픽셀 라이트박스 */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(6, 10, 14, 0.96);
+      overflow: auto;
+      padding: 1.5rem;
+    }
+    #lightbox.open { display: block; }
+    .lb-top {
+      position: sticky;
+      top: 0;
+      z-index: 105;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(24, 36, 48, 0.94);
+      padding: 0.7rem 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      border: 1px solid var(--border-line);
+    }
+    .lb-body {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    #lb-img {
+      max-width: 96vw;
+      max-height: 86vh;
+      cursor: zoom-in;
+      border-radius: 4px;
+    }
+    #lb-img.actual-size {
+      max-width: none;
+      max-height: none;
+      cursor: zoom-out;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="title-group">
+        <h1 id="album-title">포켓몬 크리스마스 사진 인화 원본</h1>
+        <div class="spec-summary" id="spec-summary"></div>
+      </div>
+      <div class="controls">
+        <button class="btn active" id="btn-2col" type="button">2열 인화 시트 보기</button>
+        <button class="btn" id="btn-1col" type="button">1열 원본 크게 보기</button>
+        <button class="btn btn-bleed" id="btn-bleed" type="button">인화 재단 안전선(4%) 표시</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="gallery"></section>
+  </main>
+
+  <div id="lightbox">
+    <div class="lb-top">
+      <span id="lb-info">이미지를 클릭하면 1:1 실제 원본 픽셀 크기로 전환됩니다.</span>
+      <div class="actions">
+        <a class="btn" id="lb-download" href="#" download>무손실 원본 PNG 다운로드</a>
+        <button class="btn active" id="lb-close" type="button">닫기 (ESC)</button>
+      </div>
+    </div>
+    <div class="lb-body">
+      <img id="lb-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script id="album-data" type="application/json">{"album_title": "메가진화 포켓몬 10선 단독 컬렉션", "album_subtitle": "", "album_slug": "pokemon-mega-evolution-10", "style_name": "극장판 페스티브 애니메이션", "print_spec": {"target_width": 1200, "target_height": 1800, "aspect_ratio": "2:3", "print_size_inch": "4x6 in", "dpi": 300}, "generated_at": "2026-12-01T15:36:04", "pages": [{"page_id": 1, "title": "메가리자몽 X — 설산 화롯가 불꽃 광장", "pokemons": ["메가리자몽 X"], "file_name": "01_mega-charizard-x-volcano-plaza.png", "original_rel_path": "./originals/01_mega-charizard-x-volcano-plaza.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3194590, "file_size_mb": 3.05, "sha256": "925be1e3b1937ef8738f619097fc702cdbe645091f5ab6f061517e53776d60b2"}, {"page_id": 2, "title": "메가루카리오 — 오로라 아이스링크 파동", "pokemons": ["메가루카리오"], "file_name": "02_mega-lucario-aurora-ice-rink.png", "original_rel_path": "./originals/02_mega-lucario-aurora-ice-rink.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3372999, "file_size_mb": 3.22, "sha256": "0d3e47c3b9dc46fc11d81bd1d002b084288b7877a6b68bea66acd26c6b712bd2"}, {"page_id": 3, "title": "메가가디안 — 크리스마스 대성당 무도회", "pokemons": ["메가가디안"], "file_name": "03_mega-gardevoir-cathedral-ballroom.png", "original_rel_path": "./originals/03_mega-gardevoir-cathedral-ballroom.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3174394, "file_size_mb": 3.03, "sha256": "655546020eff503d343eed9d259cb1e61d8ea01413cb85d618681ad4443f949e"}, {"page_id": 4, "title": "메가레쿠쟈 — 별빛 오로라 천문대", "pokemons": ["메가레쿠쟈"], "file_name": "04_mega-rayquaza-starry-sky-observatory.png", "original_rel_path": "./originals/04_mega-rayquaza-starry-sky-observatory.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3386131, "file_size_mb": 3.23, "sha256": "f29618bd08568a0df3d5c360fb00a60ef034f033888fca1c14f171bc33991c56"}, {"page_id": 5, "title": "메가팬텀 — 고딕 야시장 크리스마스", "pokemons": ["메가팬텀"], "file_name": "05_mega-gengar-halloween-xmas-town.png", "original_rel_path": "./originals/05_mega-gengar-halloween-xmas-town.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3196446, "file_size_mb": 3.05, "sha256": "d46d4210c9f889552e347329108ed92da01ceb5f96094397d1e926cfe837199f"}, {"page_id": 6, "title": "메가번치코 — 설원 등불 축제 무대", "pokemons": ["메가번치코"], "file_name": "06_mega-blaziken-lantern-festival.png", "original_rel_path": "./originals/06_mega-blaziken-lantern-festival.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3377130, "file_size_mb": 3.22, "sha256": "dfd8b11f99c4c68dc2cebd18ea6d314db88b1c104d710939383626a952d28cd8"}, {"page_id": 7, "title": "메가갸라도스 — 얼어붙은 항구 등대 축제", "pokemons": ["메가갸라도스"], "file_name": "07_mega-gyarados-frozen-harbor.png", "original_rel_path": "./originals/07_mega-gyarados-frozen-harbor.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3081209, "file_size_mb": 2.94, "sha256": "412dcf36675f3b4fb03dce1eac8d2e3c186b2c3a91f4a420077fb8a3fc423a41"}, {"page_id": 8, "title": "메가뮤츠 Y — 크리스탈 도서관 에스퍼 트리", "pokemons": ["메가뮤츠 Y"], "file_name": "08_mega-mewtwo-y-crystal-library.png", "original_rel_path": "./originals/08_mega-mewtwo-y-crystal-library.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3366109, "file_size_mb": 3.21, "sha256": "d84fdded62a2c2f3f35c0c0338ea5d10fbd3ea0b16cb3a3d3534daa8037f692b"}, {"page_id": 9, "title": "메가메타그로스 — 시계탑 산타 공방", "pokemons": ["메가메타그로스"], "file_name": "09_mega-metagross-clockwork-factory.png", "original_rel_path": "./originals/09_mega-metagross-clockwork-factory.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 3109479, "file_size_mb": 2.97, "sha256": "ae16af7a086738ee2b1f4e382ec8699dd70552cd9e7a90ac71c1a2e51f6efc4b"}, {"page_id": 10, "title": "메가입치트 — 통나무 베이커리 크리스마스 티타임", "pokemons": ["메가입치트"], "file_name": "10_mega-mawile-bakery-chalet.png", "original_rel_path": "./originals/10_mega-mawile-bakery-chalet.png", "width": 1200, "height": 1800, "dpi": 300, "file_size_bytes": 2915475, "file_size_mb": 2.78, "sha256": "61527b3a63130e6f07ef708967f9a200554abe1a2e34b96354909475ee171b03"}], "missing_pages": []}</script>
+  <script>
+    const DATA = JSON.parse(document.getElementById("album-data").textContent);
+    document.title = DATA.album_title;
+    document.getElementById("album-title").textContent = DATA.album_title;
+    document.getElementById("spec-summary").textContent =
+      `총 ${DATA.pages.length}장 · 인화 규격 ${DATA.print_spec.print_size_inch || DATA.print_spec.aspect_ratio} · ${DATA.print_spec.target_width}×${DATA.print_spec.target_height}px (${DATA.print_spec.dpi} DPI 무손실 PNG 원본 직접 노출)`;
+
+    const gallery = document.getElementById("gallery");
+
+    function openLightbox(p) {
+      const lb = document.getElementById("lightbox");
+      const img = document.getElementById("lb-img");
+      img.classList.remove("actual-size");
+      img.src = p.original_rel_path;
+      document.getElementById("lb-download").href = p.original_rel_path;
+      document.getElementById("lb-info").textContent =
+        `${p.file_name} — ${p.width}×${p.height}px (${p.dpi} DPI, ${p.file_size_mb} MB) · 이미지를 한 번 더 클릭하면 1:1 실제 픽셀로 확대됩니다.`;
+      lb.classList.add("open");
+    }
+
+    DATA.pages.forEach((p, idx) => {
+      const card = document.createElement("article");
+      card.className = "photo-card";
+
+      const wrap = document.createElement("div");
+      wrap.className = "photo-wrap";
+      const img = document.createElement("img");
+      img.src = p.original_rel_path;
+      img.alt = p.title || p.file_name;
+      const bleed = document.createElement("div");
+      bleed.className = "bleed-overlay";
+      wrap.appendChild(img);
+      wrap.appendChild(bleed);
+      wrap.onclick = () => openLightbox(p);
+
+      const footer = document.createElement("div");
+      footer.className = "photo-footer";
+
+      const left = document.createElement("div");
+      const label = document.createElement("span");
+      label.className = "photo-label";
+      label.textContent = `#${String(idx + 1).padStart(2, "0")} ${p.title || ""}`;
+      const meta = document.createElement("span");
+      meta.textContent = `${p.width}×${p.height}px · ${p.dpi} DPI · ${p.file_size_mb} MB`;
+      left.appendChild(label);
+      left.appendChild(meta);
+
+      const actions = document.createElement("div");
+      actions.className = "actions";
+      const openBtn = document.createElement("a");
+      openBtn.className = "btn-sm";
+      openBtn.href = p.original_rel_path;
+      openBtn.target = "_blank";
+      openBtn.rel = "noopener";
+      openBtn.textContent = "새창 원본";
+
+      const dlBtn = document.createElement("a");
+      dlBtn.className = "btn-sm";
+      dlBtn.href = p.original_rel_path;
+      dlBtn.setAttribute("download", "");
+      dlBtn.textContent = "PNG 저장";
+
+      actions.appendChild(openBtn);
+      actions.appendChild(dlBtn);
+
+      footer.appendChild(left);
+      footer.appendChild(actions);
+
+      card.appendChild(wrap);
+      card.appendChild(footer);
+      gallery.appendChild(card);
+    });
+
+    document.getElementById("btn-2col").onclick = () => {
+      gallery.classList.remove("single-col");
+      document.getElementById("btn-2col").classList.add("active");
+      document.getElementById("btn-1col").classList.remove("active");
+    };
+    document.getElementById("btn-1col").onclick = () => {
+      gallery.classList.add("single-col");
+      document.getElementById("btn-1col").classList.add("active");
+      document.getElementById("btn-2col").classList.remove("active");
+    };
+    document.getElementById("btn-bleed").onclick = (e) => {
+      document.body.classList.toggle("show-bleed");
+      e.currentTarget.classList.toggle("active");
+    };
+
+    document.getElementById("lb-img").onclick = (e) => e.target.classList.toggle("actual-size");
+    document.getElementById("lb-close").onclick = () => document.getElementById("lightbox").classList.remove("open");
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open");
+    });
+  </script>
+</body>
+</html>

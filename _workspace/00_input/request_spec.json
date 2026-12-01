@@ -1,0 +1,25 @@
+{
+  "user_request": "메가진화하는 포켓몬 10마리 단독(solo)으로 다시그려",
+  "album_title": "메가진화 포켓몬 10선 단독 컬렉션",
+  "album_slug": "pokemon-mega-evolution-10",
+  "cast_mode": "solo",
+  "page_count": 10,
+  "concept_summary": "대표적인 메가진화 포켓몬 10마리가 각각 독립된 겨울·크리스마스 명소 무대 위에서 다른 포켓몬 없이 오직 단독 주역(1마리)으로 빛나는 2:3 세로형 사진 인화용 화보 10종.",
+  "featured_mega_pokemon": [
+    "메가리자몽 X",
+    "메가루카리오",
+    "메가가디안",
+    "메가레쿠쟈",
+    "메가팬텀",
+    "메가번치코",
+    "메가갸라도스",
+    "메가뮤츠 Y",
+    "메가메타그로스",
+    "메가입치트"
+  ],
+  "provider": "builtin",
+  "aspect_ratio": "2:3",
+  "target_width": 1200,
+  "target_height": 1800,
+  "style_preset": "festive-anime"
+}
